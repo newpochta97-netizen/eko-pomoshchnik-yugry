@@ -12,6 +12,114 @@
 @media(max-width:800px){.hero-grid,.intro{grid-template-columns:1fr}.hero-art{min-height:250px}.ring{width:220px;height:220px}.orb{width:150px;height:150px;font-size:65px}.navlinks{gap:12px;font-size:11px}.resourcegrid{grid-template-columns:repeat(2,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.wrap{width:calc(100% - 28px)}.nav{height:64px}.navlinks{display:none}.pill{margin-left:auto}.hero{padding-top:46px}.hero h1{font-size:43px}.hero-art{min-height:220px}.stats{grid-template-columns:repeat(3,1fr)}.stat:last-child{display:none}.section{padding:55px 0}.section-head{align-items:flex-start}.grid,.massgrid,.checks,.resultgrid{grid-template-columns:1fr}.card{padding:18px}.rowend,.footinner{align-items:stretch;flex-direction:column}.rowend .btn{width:100%}.resourcegrid{grid-template-columns:1fr}.barrow{grid-template-columns:100px 1fr 44px}.metrics{gap:7px}.metric{padding:11px}.metric strong{font-size:19px}}
 @media print{.top,.hero,.section:not(#assessment),.btn,.footer{display:none!important}#assessment{padding:0}.card{box-shadow:none;border:0;padding:0}.output{display:block!important}}
+
+/* Visual refinement: visual styling only; project scope remains unchanged. */
+:root{--green:#163f34;--green2:#245d4b;--leaf:#b9da91;--cream:#f4f7f1;--ink:#1d3028;--muted:#66766d;--line:#dce6db;--orange:#d99550;--shadow:0 20px 55px rgba(22,63,52,.09);--radius:24px}
+html{scroll-padding-top:96px}
+body{background:#fcfdf9;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:-.01em}
+.top{background:rgba(252,253,249,.93);border-bottom:1px solid rgba(220,230,219,.9);box-shadow:0 6px 24px rgba(22,63,52,.035)}
+.nav{height:78px}
+.brand{font-size:17px;letter-spacing:-.035em}
+.leaf{width:42px;height:42px;border-radius:15px;background:linear-gradient(145deg,#edf5e6,#d9ebcb);box-shadow:inset 0 1px 0 #fff}
+.navlinks{gap:26px;font-size:12px;letter-spacing:.01em}
+.navlinks a{position:relative;padding:8px 0}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:2px;background:#85aa70;transition:right .2s}
+.navlinks a:hover:after{right:0}
+.pill{background:#f3f7ef;border-color:#d6e3d0;transition:.2s}
+.pill:hover{background:#e8f1df;transform:translateY(-1px)}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 82% 18%,rgba(161,202,130,.18),transparent 34%),linear-gradient(122deg,#12362e 0%,#174b3b 56%,#1d5a43 100%);padding:76px 0 38px}
+.hero:before{content:"";position:absolute;z-index:-1;width:550px;height:550px;border:1px solid rgba(220,245,206,.13);border-radius:50%;right:-190px;top:-270px;box-shadow:0 0 0 44px rgba(220,245,206,.035),0 0 0 90px rgba(220,245,206,.025)}
+.hero:after{content:"";position:absolute;z-index:-1;left:-180px;bottom:-320px;width:460px;height:460px;border:1px solid rgba(220,245,206,.1);border-radius:50%}
+.hero h1{font-size:clamp(44px,6vw,72px);line-height:1.02;letter-spacing:-.055em;font-weight:800;margin:20px 0}
+.hero .lead{max-width:590px;font-size:16px;line-height:1.85;color:#d4e4d8}
+.eyebrow,.kicker{letter-spacing:1.9px}
+.actions{gap:13px}
+.btn{min-height:46px;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(16,54,42,.14)}
+.primary{background:linear-gradient(135deg,#c8e7a5,#a9d084);color:#163d30}
+.secondary{border-color:rgba(255,255,255,.5)}
+.hero-note{display:flex;align-items:center;gap:8px}
+.hero-art{min-height:345px}
+.ring{border-color:rgba(211,238,199,.35);box-shadow:0 0 0 34px rgba(190,224,166,.055),0 0 0 72px rgba(190,224,166,.035)}
+.orb{background:radial-gradient(circle at 30% 23%,#a7d58d,#3d7b55 68%);box-shadow:0 25px 85px rgba(5,27,19,.32),inset 0 2px 10px rgba(255,255,255,.25)}
+.float{border:1px solid rgba(255,255,255,.65);box-shadow:0 18px 45px rgba(5,26,19,.2)}
+.stats{gap:12px;margin-top:42px}
+.stat{padding:12px 14px;border:1px solid rgba(221,240,211,.13);border-radius:15px;background:rgba(255,255,255,.055)}
+.stat strong{font-size:31px;letter-spacing:-.04em}
+.stat span{line-height:1.45;display:block;margin-top:3px}
+.section{padding:84px 0}
+.section.soft{background:linear-gradient(180deg,#f3f7ef 0%,#f8faf5 100%)}
+.section h2{font-size:clamp(32px,4vw,47px);letter-spacing:-.045em;line-height:1.08}
+.section p{line-height:1.8}
+.intro{gap:64px}
+.rule{background:linear-gradient(90deg,#e9f2e3,rgba(233,242,227,0));border-radius:0 12px 12px 0;padding:15px 18px}
+.section-head{align-items:flex-end;margin-bottom:32px}
+.section-head p{max-width:630px}
+.count{font-size:46px;color:#90b17f;letter-spacing:-.06em}
+.card{border:1px solid #e0e9dd;border-radius:26px;background:rgba(255,255,255,.94);padding:30px;box-shadow:0 22px 60px rgba(27,65,48,.065)}
+.field label,.field>span{font-size:12px;letter-spacing:.01em;color:#43594c}
+.field input,.field select{min-height:48px;border-radius:12px;border-color:#d7e2d4;background:#fcfdfb;padding:12px 14px;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus,.massfield input:focus{outline:none;border-color:#86ad76;box-shadow:0 0 0 3px rgba(134,173,118,.16)}
+.hint{line-height:1.55;color:#7a8980}
+.subhead{margin:28px 0 13px}
+.letter{width:34px;height:34px;background:#e7f0df;color:#2d5a3d;font-size:13px}
+.massfield{background:#fbfcf9;border-color:#e3ebe0;border-radius:13px;padding:12px 13px}
+.massfield input{border-color:#d8e3d5;border-radius:9px}
+.checks{gap:14px}
+.checks .field{padding:13px 14px;border:1px solid #e3ebe0;border-radius:13px;background:#fbfcf9}
+.checks .field select{margin-top:3px;background:#fff}
+.rowend{margin-top:24px}
+.output{border-color:#dce8d7;background:linear-gradient(180deg,#f6faf3,#fff);border-radius:18px;padding:24px}
+.output h3{font-size:22px;letter-spacing:-.025em}
+.metrics{gap:12px}
+.metric{background:linear-gradient(145deg,#edf5e8,#f5f8f2);border:1px solid #e2ecdc;border-radius:15px;padding:16px}
+.metric strong{font-size:24px;letter-spacing:-.04em}
+.panel{border-color:#e1e9de;border-radius:16px;padding:19px}
+.panel h4{font-size:14px;letter-spacing:-.01em}
+.fill{background:linear-gradient(90deg,#7fae6e,#b0ce8b)}
+.stage{background:#f4f8f0;border-top-color:#88b475;border-radius:0 0 13px 13px;padding:15px}
+.stage strong{font-size:13px}
+.notice,.warning{border-radius:14px;line-height:1.65}
+.resourcegrid{gap:15px;margin-top:28px}
+.resource{position:relative;border-radius:18px;border-color:#dce7d8;background:rgba(255,255,255,.86);padding:21px;min-height:215px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.resource:hover{transform:translateY(-4px);border-color:#b6cba9;box-shadow:0 18px 36px rgba(28,66,47,.09)}
+.resource b{font-size:17px;line-height:1.3}
+.resource small{line-height:1.65}
+.resource a{font-size:12px}
+#history .historyitem{padding:15px 2px;border-color:#e7eee4}
+#history .historyitem strong{color:#254d39}
+.footer{padding:30px 0}
+.toast{box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.route-extra-fields{display:contents}
+.route-detail{display:grid;gap:7px}
+.route-detail label{font-size:12px;font-weight:800;color:#4f6257}
+.route-detail select{width:100%;min-height:48px;border:1px solid #d5e0d4;border-radius:12px;padding:12px 14px;background:#fcfdfb;color:var(--ink)}
+.route-detail select:focus{outline:none;border-color:#86ad76;box-shadow:0 0 0 3px rgba(134,173,118,.16)}
+.route-facts{background:#edf5e8;border:1px solid #e0ebd9;padding:12px 14px;border-radius:12px;color:#405b49;font-size:12px;line-height:1.65;margin:13px 0}
+.route-save{margin-top:16px}
+.history-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.history-card{min-width:0}
+.history-card h3{font-size:16px;color:var(--green);margin:0 0 10px}
+.history-card .card{padding:18px;min-height:90px}
+.history-actions{display:flex;gap:10px;flex-wrap:wrap}
+.historyitem small{line-height:1.5}
+.regional-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 12px}
+.regional-stat{background:#fff;border:1px solid #e0e9dd;border-radius:18px;padding:20px;box-shadow:0 12px 30px rgba(27,65,48,.045)}
+.regional-stat small{display:block;color:#78877d;font-size:10px;text-transform:uppercase;letter-spacing:1.2px;font-weight:800}
+.regional-stat strong{display:block;color:#1c523a;font-size:clamp(24px,3vw,34px);letter-spacing:-.05em;line-height:1.2;margin:8px 0}
+.regional-stat span{display:block;color:#65756b;font-size:12px;line-height:1.6}
+.regional-footnote{font-size:11px!important;color:#78877d!important;line-height:1.7!important;margin:12px 0 25px}
+.model-example{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:linear-gradient(120deg,#173f34,#235c45);color:#fff;border-radius:24px;padding:26px 30px;box-shadow:0 18px 48px rgba(22,63,52,.12)}
+.model-example h3{color:#fff;font-size:20px;letter-spacing:-.02em;margin:0 0 7px}
+.model-example p{color:#d5e5d7;font-size:12px;margin:0}
+.model-values{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.model-value{padding:13px;border:1px solid rgba(255,255,255,.17);background:rgba(255,255,255,.06);border-radius:13px}
+.model-value small{display:block;color:#bed3c2;font-size:10px;line-height:1.4}
+.model-value strong{display:block;color:#c7e7a6;font-size:20px;margin-top:5px}
+@media(max-width:800px){.hero{padding-top:62px}.intro{gap:26px}.card{padding:24px}.regional-stats{grid-template-columns:1fr 1fr}.regional-stat:last-child{grid-column:1/-1}.history-grid{grid-template-columns:1fr}.model-example{grid-template-columns:1fr}}
+@media(max-width:560px){.nav{height:68px}.hero{padding-top:48px}.hero h1{font-size:44px}.hero-art{min-height:230px}.stats{grid-template-columns:repeat(3,1fr);gap:7px}.stat{padding:10px 8px}.stat strong{font-size:24px}.stat span{font-size:10px}.section{padding:58px 0}.card{padding:18px;border-radius:20px}.section-head{gap:10px}.count{font-size:36px}.rowend .btn{width:100%}.regional-stats{grid-template-columns:1fr}.regional-stat:last-child{grid-column:auto}.model-example{padding:20px}.model-values{gap:6px}.model-value{padding:10px}.model-value strong{font-size:17px}.history-actions{width:100%}.history-actions .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -20,7 +128,12 @@
 <section class="hero"><div class="wrap"><div class="hero-grid"><div><div class="eyebrow">Практичный экологический помощник</div><h1>Меньше отходов.<br><span>Больше понятных</span><br>решений.</h1><p class="lead">Оцените, как устроено обращение с отходами дома, в школе или организации. Разберитесь, что делать с конкретной вещью, и составьте реалистичный план действий.</p><div class="actions"><a class="btn primary" href="#assessment">Оценить объект →</a><a class="btn secondary" href="#route">Найти решение</a></div><div class="hero-note">✓ Без регистрации. Данные сохраняются только в вашем браузере.</div></div><div class="hero-art"><div class="ring"><div class="orb">🌿</div></div><div class="float f1">↻ Сначала повторно<small>использовать</small></div><div class="float f2">✓ Проверить маршрут<small>до передачи отходов</small></div></div></div><div class="stats"><div class="stat"><strong>8</strong><span>категорий предметных ситуаций</span></div><div class="stat"><strong>6</strong><span>потоков для первичной оценки</span></div><div class="stat"><strong>30</strong><span>дней в плане улучшений</span></div><div class="stat"><strong>Югра</strong><span>региональный контекст</span></div></div></div></section>
 <section class="section"><div class="wrap intro"><div><div class="kicker">Логика проекта</div><h2>Не всякий раздельный сбор означает переработку.</h2></div><div><p>Экологический совет полезен только тогда, когда его можно применить в конкретной ситуации. Важно учитывать материал, состояние вещи, местные условия приёма и возможность повторного использования.</p><p class="rule">Порядок действий начинается с предотвращения отходов и продления срока службы вещей — и только затем переходит к подтверждённой передаче материалов.</p></div></div></section>
 <section class="section soft" id="route"><div class="wrap"><div class="section-head"><div><div class="kicker">01 / Подбор маршрута</div><h2>Что делать с этой вещью?</h2><p>Выберите категорию, укажите состояние предмета и населённый пункт. Помощник предложит последовательность действий и предупредит об ограничениях.</p></div><div class="count">8<br><small style="font-size:11px">категорий</small></div></div>
-<div class="card"><form id="routeForm"><div class="grid"><div class="field"><label for="category">Категория отхода</label><select id="category"><option value="batteries">Батарейки и аккумуляторы</option><option value="electronics">Электроника и техника</option><option value="textile">Одежда, обувь и текстиль</option><option value="packaging">Упаковка и пластик</option><option value="paper">Бумага и картон</option><option value="glass">Стекло</option><option value="bulky">Мебель и крупные вещи</option><option value="food">Пищевые отходы</option></select></div><div class="field"><label for="city">Населённый пункт</label><select id="city"><option>Мегион</option><option>Нижневартовск</option><option>Сургут</option><option>Другой населённый пункт Югры</option></select></div><div class="field"><label for="condition">Состояние предмета</label><select id="condition"><option value="good">Исправен / чистый / пригоден</option><option value="repair">Требует ремонта или очистки</option><option value="damaged">Повреждён / загрязнён / непригоден</option><option value="unknown">Состояние или состав неизвестны</option></select></div><div class="field"><label for="recipient">Известен ли получатель?</label><select id="recipient"><option value="no">Пока нет</option><option value="yes">Да, условия приёма проверены</option></select></div></div><div class="rowend"><p class="hint">Рекомендации основаны на общих правилах. Адрес и фактический приём необходимо проверять отдельно.</p><button class="btn primary" type="submit">Подобрать действия →</button></div></form><div id="routeResult" class="output" hidden aria-live="polite"></div></div></div></section>
+<div class="card"><form id="routeForm"><div class="grid" id="routeBaseFields">
+<div class="field"><label for="category">Категория отхода</label><select id="category"><option value="batteries">Батарейки и аккумуляторы</option><option value="electronics">Электроника и техника</option><option value="textile">Одежда, обувь и текстиль</option><option value="packaging">Упаковка и пластик</option><option value="paper">Бумага и картон</option><option value="glass">Стекло</option><option value="bulky">Мебель и крупные вещи</option><option value="food">Пищевые отходы</option></select></div>
+<div class="field"><label for="city">Населённый пункт</label><select id="city"><option>Мегион</option><option>Нижневартовск</option><option>Сургут</option><option>Другой населённый пункт Югры</option></select></div>
+<div id="routeExtraFields" class="route-extra-fields"></div>
+<div class="field"><label for="recipient">Известен ли получатель?</label><select id="recipient"><option value="no">Нет / условия не проверены</option><option value="yes">Да, условия приёма проверены</option></select></div>
+</div><div class="rowend"><p class="hint">Рекомендации основаны на общих правилах. Адрес и фактический приём необходимо проверять отдельно.</p><button class="btn primary" type="submit">Подобрать действия →</button></div></form><div id="routeResult" class="output" hidden aria-live="polite"></div></div></div></section>
 <section class="section" id="assessment"><div class="wrap"><div class="section-head"><div><div class="kicker">02 / Первичная самооценка</div><h2>Как устроена система обращения с отходами?</h2><p>Введите данные об объекте. Расчёт покажет сумму известных масс, удельный показатель и пробелы в учёте.</p></div><div class="count">6<br><small style="font-size:11px">потоков</small></div></div>
 <div class="card"><form id="assessmentForm"><div class="subhead"><span class="letter">А</span><h3>Сведения об объекте</h3></div><div class="grid"><div class="field"><label for="objectType">Тип объекта</label><select id="objectType"><option>Домохозяйство</option><option>Школа или класс</option><option>Офис</option><option>Кафе или столовая</option></select></div><div class="field"><label for="people">Число людей</label><input id="people" type="number" min="1" max="100000" value="25" required></div><div class="field"><label for="period">Период наблюдения</label><select id="period"><option value="неделю">Неделя</option><option value="месяц" selected>Месяц</option></select></div><div class="field"><label for="quality">Качество исходных данных</label><select id="quality"><option value="measured">Измерены или записаны</option><option value="estimated">Оценены приблизительно</option><option value="unknown">Пока не измерялись</option></select></div></div>
 <div class="subhead"><span class="letter">Б</span><h3>Масса отходов</h3></div><p class="hint">Введите массу в килограммах за выбранный период. Пустое поле означает «неизвестно», значение 0 — измеренный нулевой объём.</p><div class="massgrid" id="massFields">
@@ -37,17 +150,25 @@
 <div class="field"><label for="clean">Сырьё часто загрязняется?</label><select id="clean"><option value="yes">Да</option><option value="no">Нет / редко</option><option value="unknown">Неизвестно</option></select></div>
 <div class="field"><label for="single">Многоразовые альтернативы одноразовым изделиям используются?</label><select id="single"><option value="no">Пока недостаточно</option><option value="yes">Да</option><option value="unknown">Неизвестно</option></select></div>
 <div class="field"><label for="foodPlan">Есть практика предотвращения пищевых остатков?</label><select id="foodPlan"><option value="no">Нет</option><option value="yes">Да</option><option value="unknown">Неизвестно</option></select></div>
-<div class="field"><label for="hazardRoute">Есть безопасный маршрут для батареек и техники?</label><select id="hazardRoute"><option value="no">Нет / не проверен</option><option value="yes">Да</option><option value="unknown">Неизвестно</option></select></div>
+<div class="field"><label for="hazardRoute">Есть безопасный маршрут для батареек и техники?</label><select id="hazardRoute"><option value="unknown">Неизвестно</option><option value="no">Нет / не проверен</option><option value="yes">Да</option></select></div>
+<div class="field"><label for="responsible">Назначен ли ответственный за учёт и организацию процесса?</label><select id="responsible"><option value="unknown">Неизвестно / не определён</option><option value="yes">Да</option><option value="no">Нет</option></select></div>
 </div><div class="rowend"><p class="hint">Это добровольная первичная самооценка, а не официальная экологическая проверка.</p><button class="btn primary" type="submit">Рассчитать и составить план →</button></div></form>
-<div id="assessmentResult" class="output" hidden aria-live="polite"><div class="rowend"><div><div class="kicker">Результат самооценки</div><h3 id="resultTitle"></h3><p class="hint" id="resultMeta"></p></div><div class="actions"><button id="printBtn" class="btn light small" type="button">Печать</button><button id="exportBtn" class="btn light small" type="button">Экспорт JSON</button></div></div><div id="metrics" class="metrics"></div><div class="resultgrid"><div class="panel"><h4>Введённая масса по потокам</h4><div id="chart"></div><p id="chartNote" class="hint"></p></div><div class="panel"><h4>Приоритетные действия</h4><ol id="priorities" class="priorities"></ol></div></div><div class="panel" style="margin-top:14px"><h4>План на 30 дней</h4><div id="timeline" class="timeline"></div></div><div class="notice"><strong>Важно.</strong> Доля потоков с ненулевой введённой массой не является долей переработанных отходов. Фактический результат подтверждается только сведениями о передаче и последующей обработке.</div><div class="rowend"><button id="saveBtn" class="btn primary" type="button">Сохранить в истории</button><span class="hint">История хранится только в этом браузере.</span></div></div>
+<div id="assessmentResult" class="output" hidden aria-live="polite"><div class="rowend"><div><div class="kicker">Результат самооценки</div><h3 id="resultTitle"></h3><p class="hint" id="resultMeta"></p></div><div class="actions"><button id="printBtn" class="btn light small" type="button">Печать</button><button id="exportBtn" class="btn light small" type="button">Экспорт JSON</button></div></div><div id="metrics" class="metrics"></div><div class="resultgrid"><div class="panel"><h4>Введённая масса по потокам</h4><div id="chart"></div><p id="chartNote" class="hint"></p></div><div class="panel"><h4>Приоритетные действия</h4><ol id="priorities" class="priorities"></ol></div></div><div class="panel" style="margin-top:14px"><h4>План на 30 дней</h4><div id="timeline" class="timeline"></div></div><div class="notice"><strong>Важно.</strong> K показывает долю потоков с ненулевой введённой массой среди шести учитываемых потоков. Это не доля переработанных отходов и не показатель эффективности переработки. Пустое поле означает отсутствие данных, а не нулевое образование отходов. Фактический результат подтверждается только сведениями о передаче и последующей обработке.</div><div class="rowend"><button id="saveBtn" class="btn primary" type="button">Сохранить в истории</button><span class="hint">История хранится только в этом браузере.</span></div></div>
 </div></div></section>
-<section class="section soft" id="region"><div class="wrap"><div class="kicker">03 / Региональный блок</div><h2>Проверяйте условия перед поездкой.</h2><p>Адреса, графики и перечни принимаемых фракций могут меняться. Уточняйте условия у организации перед передачей отходов.</p><div class="resourcegrid">
+<section class="section" id="model-example"><div class="wrap"><div class="model-example"><div><div class="eyebrow">Демонстрационный расчёт</div><h3>Как читать расчётные показатели</h3><p>Условный пример из рукописи: школьный объект, 25 человек, один месяц наблюдения. Это модельные данные, а не реальные замеры школы.</p></div><div class="model-values"><div class="model-value"><small>Общая масса M</small><strong>22,2 кг</strong></div><div class="model-value"><small>На одного человека q</small><strong>0,888 кг</strong></div><div class="model-value"><small>Потоки с массой &gt; 0, K</small><strong>100 %</strong></div></div></div></div></section>
+<section class="section soft" id="region"><div class="wrap"><div class="kicker">03 / Региональный блок</div><h2>Проверяйте условия перед поездкой.</h2><p>Адреса, графики и перечни принимаемых фракций могут меняться. Уточняйте условия у организации перед передачей отходов.</p><div class="regional-stats">
+<div class="regional-stat"><small>ТКО вывезено за 2025 год</small><strong>475 095 т</strong><span>Объём, указанный региональным оператором АО «Югра-Экология».</span></div>
+<div class="regional-stat"><small>Направлено на сортировочные линии</small><strong>137 861 т</strong><span>Около 29 % от вывезенного объёма. Направление на сортировку не подтверждает переработку всего материала.</span></div>
+<div class="regional-stat"><small>Принято экоцентрами</small><strong>419 т</strong><span>Вторичное сырьё приняли четыре экоцентра сети «Югра Собирает».</span></div>
+</div>
+<p class="regional-footnote">Показатели относятся к разным этапам и каналам обращения с отходами. Их нельзя механически складывать или трактовать как единый объём переработки. <a href="https://www.yugra-ecology.ru/news/v-yugre-cherez-sortirovochnye-linii-prohodit-29percent-othodov" target="_blank" rel="noopener">Источник: АО «Югра-Экология» ↗</a></p>
+<div class="resourcegrid">
 <div class="resource"><span>⌖ Официальный перечень</span><b>Экоцентры «Югра Собирает»</b><small>Площадки, режим работы и принимаемые материалы.</small><a target="_blank" rel="noopener" href="https://sobiraet.yugra-ecology.ru/ecocenters">Открыть ресурс ↗</a></div>
 <div class="resource"><span>§ Муниципальный документ</span><b>Порядок накопления ТКО в Мегионе</b><small>Правила накопления, включая раздельное.</small><a target="_blank" rel="noopener" href="https://base.garant.ru/74245576/">Посмотреть ↗</a></div>
 <div class="resource"><span>⌂ Муниципальный документ</span><b>Правила благоустройства Нижневартовска</b><small>Требования к содержанию территории и отходам.</small><a target="_blank" rel="noopener" href="https://www.n-vartovsk.ru/town/devel_territory/pravila_blag/">Посмотреть ↗</a></div>
 <div class="resource"><span>▤ Региональный документ</span><b>Территориальная схема Югры</b><small>Сведения о региональной системе обращения с отходами.</small><a target="_blank" rel="noopener" href="https://base.garant.ru/413020125/">Посмотреть ↗</a></div>
 </div><div class="warning">Наличие пункта в справочном источнике не гарантирует, что конкретная фракция принимается сегодня. Перед поездкой уточните адрес, режим и условия приёма.</div></div></section>
-<section class="section" id="history"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Локальные данные</div><h2>История оценок</h2><p>Сохранённые результаты доступны только в этом браузере на этом устройстве.</p></div><button id="clearHistory" class="btn light small" type="button">Очистить историю</button></div><div id="history" class="card"><p class="hint">Пока нет сохранённых результатов.</p></div></div></section>
+<section class="section" id="history"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Локальные данные</div><h2>История работы с платформой</h2><p>Оценки и сохранённые решения доступны только в этом браузере на этом устройстве.</p></div><div class="history-actions"><button id="exportHistory" class="btn light small" type="button">Экспорт истории JSON</button><button id="clearHistory" class="btn light small" type="button">Очистить историю</button></div></div><div class="history-grid"><div class="history-card"><h3>Оценки объектов</h3><div id="history" class="card"><p class="hint">Пока нет сохранённых результатов.</p></div></div><div class="history-card"><h3>Решения по отдельным предметам</h3><div id="routeHistory" class="card"><p class="hint">Пока нет сохранённых решений.</p></div></div></div></div></section>
 <section class="section soft" id="about"><div class="wrap intro"><div><div class="kicker">05 / О проекте</div><h2>Понятный маршрут вместо общего совета.</h2></div><div><p>«ЭкоПомощник Югры» — учебный проект на стыке экологии и цифровых технологий. Он помогает собрать исходные сведения, увидеть пробелы в организации обращения с отходами и выбрать первые шаги.</p><p><strong>Основные принципы:</strong> предотвращение образования отходов, повторное использование, проверка маршрута передачи и честное отображение неизвестных данных.</p><p class="hint">Платформа использует заранее заданные правила и не заменяет консультацию регионального оператора, муниципальных служб или профильных организаций. Информация носит справочный характер.</p></div></div></section>
 </main><footer class="footer"><div class="wrap footinner"><strong>ЭкоПомощник Югры</strong><span class="muted">Учебный проект · Данные оценок хранятся локально</span><a href="#home">Наверх ↑</a></div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script>
@@ -65,16 +186,80 @@ glass:{first:'Разные виды стекла не всегда приним�
 bulky:{first:'Крупный предмет не обязательно сразу становится отходом.',good:'Рассмотрите ремонт, продажу, передачу или повторное использование. Для крупногабаритного вывоза проверьте муниципальные правила.',repair:'Оцените ремонт и возможность передачи вещи мастерской или другому пользователю.',damaged:'Не оставляйте крупную вещь у обычного контейнера, если для неё предусмотрен отдельный порядок вывоза. Уточните правила у управляющей или муниципальной организации.',unknown:'Определите габариты, материал и наличие опасных компонентов; уточните допустимый способ вывоза.'},
 food:{first:'Лучший способ обращения с пищевыми отходами — не допускать их образования.',good:'Планируйте покупки и порции, храните продукты с учётом сроков годности. Пригодную еду можно использовать или передать с соблюдением санитарных требований.',repair:'Пересмотрите объёмы закупки, хранения и приготовления. Отделяйте съедобные продукты от несъедобных остатков.',damaged:'Испорченные продукты нельзя передавать для употребления. Уточните допустимый способ обращения с такими отходами для вашего объекта и местных условий.',unknown:'Установите источник остатков: закупка, хранение, приготовление или тарелочные отходы. Это поможет подобрать меры предотвращения.'}
 };
-const routeForm=$('#routeForm');
-routeForm.addEventListener('submit',e=>{
-e.preventDefault();
-const key=$('#category').value,condition=$('#condition').value,city=$('#city').value,recipient=$('#recipient').value,r=routeText[key];
-const steps=[r.first,r[condition]];
-if(recipient==='yes')steps.push('Сохраните сведения о получателе и условиях приёма: адрес, перечень фракций, график и ограничения.');
-else steps.push('До поездки найдите официального получателя и свяжитесь с ним. Уточните, принимается ли именно этот материал, в каком состоянии и на каких условиях.');
-steps.push('Если маршрут передачи не подтверждён, не обозначайте предмет как переработанный. Зафиксируйте, что требует уточнения.');
-$('#routeResult').hidden=false;
-$('#routeResult').innerHTML='<h3>Рекомендуемая последовательность · '+city+'</h3><ol class="steps">'+steps.map(x=>'<li>'+escapeHtml(x)+'</li>').join('')+'</ol><div class="warning">Это справочная рекомендация, а не подтверждение наличия пункта приёма. Фактические адреса и условия необходимо проверить.</div>';
+const routeFields={
+batteries:[
+ {id:"routeType",label:"Тип элемента питания",options:[["household","Бытовая батарейка"],["rechargeable","Аккумулятор"]]},
+ {id:"routeState",label:"Состояние элемента питания",options:[["good","Внешне целый"],["damaged","Повреждён, вздут или протекает"],["unknown","Неизвестно"]]}
+],
+electronics:[
+ {id:"routeType",label:"Тип устройства",options:[["small","Небольшое устройство"],["large","Крупная бытовая техника"],["other","Другое"]]},
+ {id:"routeState",label:"Работоспособность",options:[["good","Работает"],["repair","Можно попробовать отремонтировать"],["damaged","Не работает / повреждено"],["unknown","Неизвестно"]]}
+],
+textile:[
+ {id:"routeType",label:"Вид текстиля",options:[["clothes","Одежда"],["shoes","Обувь"],["home","Домашний текстиль"]]},
+ {id:"routeState",label:"Состояние вещи",options:[["good","Можно использовать дальше"],["repair","Требуется ремонт"],["damaged","Непригодна к носке"],["unknown","Неизвестно"]]}
+],
+packaging:[
+ {id:"routeType",label:"Материал / маркировка",options:[["known","Маркировка известна"],["unknown","Маркировка неизвестна"],["mixed","Смешанный материал"]]},
+ {id:"routeState",label:"Состояние упаковки",options:[["good","Чистая и сухая"],["damaged","Загрязнённая или влажная"],["unknown","Неизвестно"]]}
+],
+paper:[
+ {id:"routeType",label:"Вид материала",options:[["cardboard","Картон"],["office","Бумага"],["mixed","Смешанная бумажная упаковка"]]},
+ {id:"routeState",label:"Состояние бумаги",options:[["good","Чистая и сухая"],["damaged","Влажная или сильно загрязнена"],["unknown","Неизвестно"]]}
+],
+glass:[
+ {id:"routeType",label:"Тип стекла",options:[["container","Бутылка или банка"],["window","Листовое / оконное стекло"],["other","Другое"]]},
+ {id:"routeState",label:"Состояние стекла",options:[["good","Целое"],["damaged","Разбитое"],["unknown","Неизвестно"]]}
+],
+bulky:[
+ {id:"routeType",label:"Тип крупного предмета",options:[["furniture","Мебель"],["appliance","Крупная техника"],["other","Другое"]]},
+ {id:"routeState",label:"Состояние предмета",options:[["good","Можно использовать"],["repair","Требуется ремонт"],["damaged","Непригоден к использованию"],["unknown","Неизвестно"]]}
+],
+food:[
+ {id:"routeType",label:"Источник остатков",options:[["purchase","Покупки и хранение"],["kitchen","Приготовление пищи"],["serving","Порции и тарелки"]]},
+ {id:"routeState",label:"Состояние продуктов / остатков",options:[["good","Продукт ещё пригоден к употреблению"],["repair","Остатки приготовления"],["damaged","Испорченные пищевые остатки"],["unknown","Неизвестно"]]}
+]
+};
+let latestRoute=null;
+const ROUTE_HISTORY_KEY="ekoPomoshchnikRouteHistoryV1";
+function renderRouteFields(){
+ const key=$("#category").value;
+ $("#routeExtraFields").innerHTML=routeFields[key].map(field=>'<div class="route-detail"><label for="'+field.id+'">'+field.label+'</label><select id="'+field.id+'">'+field.options.map(([value,label])=>'<option value="'+value+'">'+label+'</option>').join("")+'</select></div>').join("");
+ $("#routeResult").hidden=true;
+ latestRoute=null;
+}
+$("#category").addEventListener("change",renderRouteFields);
+renderRouteFields();
+function renderRouteResult(route){
+ latestRoute=route;
+ const detailText=route.typeLabel+": "+route.typeText+"; "+route.stateLabel.toLowerCase()+": "+route.stateText;
+ $("#routeResult").hidden=false;
+ $("#routeResult").innerHTML='<h3>'+escapeHtml(route.title||"Рекомендуемая последовательность")+' · '+escapeHtml(route.city)+'</h3><p class="route-facts">'+escapeHtml(detailText)+'</p><ol class="steps">'+route.steps.map(x=>'<li>'+escapeHtml(x)+'</li>').join("")+'</ol><div class="warning">'+escapeHtml(route.warning)+'</div><button id="saveRoute" class="btn primary small route-save" type="button">Сохранить решение в истории</button>';
+}
+
+const routeForm=$("#routeForm");
+routeForm.addEventListener("submit",e=>{
+ e.preventDefault();
+ const key=$("#category").value,city=$("#city").value,recipient=$("#recipient").value,r=routeText[key];
+ const typeSelect=$("#routeType"),stateSelect=$("#routeState");
+ const rawState=stateSelect.value;
+ const steps=[r.first,r[rawState]];
+ if(recipient==="yes")steps.push("Сохраните сведения о получателе и условиях приёма: адрес, перечень фракций, график и ограничения.");
+ else steps.push("До поездки найдите официального получателя и свяжитесь с ним. Уточните, принимается ли именно этот материал, в каком состоянии и на каких условиях.");
+ steps.push("Если маршрут передачи не подтверждён, не обозначайте предмет как переработанный. Зафиксируйте, что требует уточнения.");
+ const route={
+  date:new Date().toISOString(),category:key,categoryLabel:$("#category").selectedOptions[0].textContent,
+  city,typeLabel:routeFields[key][0].label,typeText:typeSelect.selectedOptions[0].textContent,
+  stateLabel:routeFields[key][1].label,stateText:stateSelect.selectedOptions[0].textContent,
+  recipient,title:r.first,steps,warning:"Это справочная рекомендация, а не подтверждение наличия пункта приёма. Фактические адреса и условия необходимо проверить."
+ };
+ renderRouteResult(route);
+});
+$("#routeResult").addEventListener("click",e=>{
+ if(e.target.id!=="saveRoute"||!latestRoute)return;
+ const items=getRouteHistory();items.unshift(latestRoute);
+ localStorage.setItem(ROUTE_HISTORY_KEY,JSON.stringify(items.slice(0,10)));
+ renderHistory();toast("Решение сохранено в истории.");
 });
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function num(v){return Number.isFinite(v)?v.toLocaleString('ru-RU',{maximumFractionDigits:2}):'—';}
@@ -87,8 +272,9 @@ const v=Number(i.value);if(!Number.isFinite(v)||v<0)throw Error('Масса от
 masses[i.dataset.mass]=v;
 });
 const entered=Object.values(masses).filter(v=>v!==null),missing=6-entered.length,total=entered.length?entered.reduce((a,b)=>a+b,0):null,positive=entered.filter(v=>v>0).length;
-const checks={bins:$('#bins').value,receiver:$('#receiver').value,clean:$('#clean').value,single:$('#single').value,foodPlan:$('#foodPlan').value,hazardRoute:$('#hazardRoute').value};
-return {date:new Date().toISOString(),objectType:$('#objectType').value,people,period:$('#period').value,quality:$('#quality').value,masses,checks,total,perPerson:total===null?null:total/people,missing,positive};
+const checks={bins:$('#bins').value,receiver:$('#receiver').value,clean:$('#clean').value,single:$('#single').value,foodPlan:$('#foodPlan').value,hazardRoute:$('#hazardRoute').value,responsible:$('#responsible').value};
+const share=positive/6*100;
+return {date:new Date().toISOString(),objectType:$('#objectType').value,people,period:$('#period').value,quality:$('#quality').value,masses,checks,total,perPerson:total===null?null:total/people,missing,positive,share};
 }
 function priorities(d){
 const p=[];
@@ -99,14 +285,16 @@ if(d.checks.clean==='yes')p.push('Снизить загрязнение втор
 if(d.checks.single!=='yes')p.push('Найти многоразовые альтернативы часто используемым одноразовым изделиям.');
 if(d.checks.foodPlan!=='yes')p.push('Начать наблюдение за пищевыми остатками и причинами их образования.');
 if(d.checks.hazardRoute!=='yes')p.push('Проверить отдельный безопасный маршрут для батареек и электроники.');
+if(d.checks.responsible==='no')p.push('Назначить ответственного за учёт, проверку условий передачи и контроль выполнения мероприятий.');
+if(d.checks.responsible==='unknown')p.push('Уточнить, кто отвечает за учёт отходов и организацию передачи материалов.');
 if(!p.length)p.push('Сохранить сопоставимую базовую оценку и повторить измерения через месяц.');
 return p.slice(0,8);
 }
 const plan=[
-['Дни 1–7','Собрать исходные данные','Назначить ответственного, выбрать единицы учёта и начать фиксировать массу или количество отходов.'],
-['Дни 8–14','Проверить маршруты','Связаться с потенциальными получателями и уточнить список фракций, состояние сырья и график приёма.'],
-['Дни 15–21','Внедрить первые меры','Организовать подходящие ёмкости, маркировку, повторное использование и сокращение одноразовых изделий.'],
-['Дни 22–30','Сравнить и скорректировать','Повторить измерения в сопоставимых условиях, оценить качество данных и скорректировать план.']
+['Дни 1–7','Исходный учёт','Назначить ответственного; выбрать период и способ измерения; записать массы шести потоков или отметить, какие данные пока отсутствуют.'],
+['Дни 8–14','Проверка маршрутов','Уточнить получателей и условия приёма; проверить адреса, графики и перечни фракций по официальным источникам.'],
+['Дни 15–21','Внедрение приоритетных мер','Начать с одного-двух выполнимых действий: организовать отдельное накопление при наличии получателя, сократить одноразовые изделия или скорректировать причины пищевых потерь; закрепить ответственных.'],
+['Дни 22–30','Повторная оценка','Повторить измерения тем же способом; проверить загрязнение, полноту данных и выполнение выбранных действий; скорректировать следующий план.']
 ];
 function render(d){
 latest=d;
@@ -115,7 +303,7 @@ $('#resultMeta').textContent=d.people+' чел. · за '+d.period+' · '+({meas
 const metrics=[
 ['Сумма введённых масс',d.total===null?'Нет данных':num(d.total)+' кг','Только заполненные поля'],
 ['На одного человека',d.perPerson===null?'Нет данных':num(d.perPerson)+' кг','За '+d.period],
-['Потоки с массой > 0',d.positive+' из 6','Не является долей переработки'],
+['Доля потоков K',num((d.share??(d.positive/6*100)))+' %',d.positive+' из 6 с ненулевой массой'],
 ['Неизвестные значения',String(d.missing)+' из 6','Пустое поле не равно нулю']
 ];
 $('#metrics').innerHTML=metrics.map(m=>'<div class="metric"><small>'+m[0]+'</small><strong>'+m[1]+'</strong><small>'+m[2]+'</small></div>').join('');
@@ -138,11 +326,23 @@ if(!latest)return;const items=getHistory();items.unshift(latest);localStorage.se
 });
 function download(d){const blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='eko-pomoshchnik-result.json';a.click();URL.revokeObjectURL(url);}
 function getHistory(){try{const x=JSON.parse(localStorage.getItem('ekoPomoshchnikHistoryV1')||'[]');return Array.isArray(x)?x:[]}catch{return[]}}
+function getRouteHistory(){try{const x=JSON.parse(localStorage.getItem(ROUTE_HISTORY_KEY)||"[]");return Array.isArray(x)?x:[]}catch{return[]}}
 function renderHistory(){
-const items=getHistory();$('#history').innerHTML=items.length?items.map((d,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(d.objectType)+'</strong><small>'+new Date(d.date).toLocaleString('ru-RU')+' · '+d.people+' чел. · '+d.period+'</small></div><div><strong>'+(d.total===null?'Нет данных':num(d.total)+' кг')+'</strong><br><button data-load="'+i+'" type="button">Показать</button></div></div>').join(''):'<p class="hint">Пока нет сохранённых результатов.</p>';
+ const items=getHistory();
+ $("#history").innerHTML=items.length?items.map((d,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(d.objectType)+'</strong><small>'+new Date(d.date).toLocaleString("ru-RU")+' · '+d.people+' чел. · '+escapeHtml(d.period)+'</small></div><div><strong>'+(d.total===null?"Нет данных":num(d.total)+" кг")+'</strong><br><button data-load="'+i+'" type="button">Показать</button></div></div>').join(""):'<p class="hint">Пока нет сохранённых результатов.</p>';
+ const routes=getRouteHistory();
+ $("#routeHistory").innerHTML=routes.length?routes.map((r,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(r.categoryLabel)+'</strong><small>'+new Date(r.date).toLocaleString("ru-RU")+' · '+escapeHtml(r.city)+' · '+escapeHtml(r.typeText)+'</small></div><div><button data-route-load="'+i+'" type="button">Показать</button></div></div>').join(""):'<p class="hint">Пока нет сохранённых решений.</p>';
 }
-$('#history').addEventListener('click',e=>{const b=e.target.closest('[data-load]');if(!b)return;const d=getHistory()[Number(b.dataset.load)];if(d)render(d);});
-$('#clearHistory').addEventListener('click',()=>{localStorage.removeItem('ekoPomoshchnikHistoryV1');renderHistory();toast('История очищена.');});
+$("#history").addEventListener("click",e=>{const b=e.target.closest("[data-load]");if(!b)return;const d=getHistory()[Number(b.dataset.load)];if(d)render(d);});
+$("#routeHistory").addEventListener("click",e=>{const b=e.target.closest("[data-route-load]");if(!b)return;const r=getRouteHistory()[Number(b.dataset.routeLoad)];if(r){renderRouteResult(r);$("#route").scrollIntoView({behavior:"smooth"});}});
+$("#exportHistory").addEventListener("click",()=>{
+ const payload={assessments:getHistory(),routes:getRouteHistory(),exportedAt:new Date().toISOString()};
+ const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download="eko-pomoshchnik-history.json";a.click();URL.revokeObjectURL(url);
+});
+$("#clearHistory").addEventListener("click",()=>{
+ localStorage.removeItem("ekoPomoshchnikHistoryV1");localStorage.removeItem(ROUTE_HISTORY_KEY);renderHistory();toast("Локальная история очищена.");
+});
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
 renderHistory();
 </script>
