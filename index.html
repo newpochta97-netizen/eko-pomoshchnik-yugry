@@ -120,10 +120,53 @@ body{background:#fcfdf9;color:var(--ink);font-family:Inter,ui-sans-serif,system-
 @media(max-width:560px){.nav{height:68px}.hero{padding-top:48px}.hero h1{font-size:44px}.hero-art{min-height:230px}.stats{grid-template-columns:repeat(3,1fr);gap:7px}.stat{padding:10px 8px}.stat strong{font-size:24px}.stat span{font-size:10px}.section{padding:58px 0}.card{padding:18px;border-radius:20px}.section-head{gap:10px}.count{font-size:36px}.rowend .btn{width:100%}.regional-stats{grid-template-columns:1fr}.regional-stat:last-child{grid-column:auto}.model-example{padding:20px}.model-values{gap:6px}.model-value{padding:10px}.model-value strong{font-size:17px}.history-actions{width:100%}.history-actions .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
+
+.skip{position:absolute;left:-10000px;top:8px;z-index:50;padding:10px 14px;background:#fff;color:var(--green);border-radius:9px;font-weight:800}
+.skip:focus{left:12px;outline:3px solid var(--orange);outline-offset:3px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.menu-toggle{display:none;border:1px solid #d6e3d0;background:#f3f7ef;color:var(--green);border-radius:24px;padding:9px 13px;font-size:12px;font-weight:800}
+@media(max-width:800px){.nav{position:relative}.menu-toggle{display:block}.navlinks{display:none!important;position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:25;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 16px 38px rgba(22,63,52,.14);flex-direction:column;align-items:stretch;gap:3px}.navlinks.open{display:flex!important}.navlinks a{padding:11px 12px;border-radius:10px}.navlinks a:hover{background:#f1f6ed}}
+@media(max-width:560px){.pill{display:none}.nav{gap:10px}.brand{font-size:15px}.leaf{width:38px;height:38px}}
+.route-fact-list{margin:8px 0 15px;padding-left:20px;font-size:12px;color:#51645a}
+.route-fact-list li{margin:4px 0}
+.route-reliability{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.route-reliability>div{border:1px solid #dfe9dc;border-radius:13px;background:#f7faf4;padding:12px 14px}
+.route-reliability b{display:block;color:var(--green);font-size:12px;margin-bottom:4px}
+.route-reliability small{display:block;color:#697a70;line-height:1.55;font-size:11px}
+.route-source{margin:10px 0 0!important;padding-top:10px;border-top:1px solid #e8eee5}
+.route-source a{font-size:12px;font-weight:800;color:#2d704b;text-decoration:underline}
+.route-source small{display:block;margin-top:4px;color:#748278;font-size:11px;line-height:1.55}
+.zero-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.zero-grid h3,.paper-calculator h3{margin:0 0 15px;color:var(--green);font-size:20px;letter-spacing:-.025em}
+.zero-principle{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e8eee5}
+.zero-principle:last-child{border-bottom:0}
+.zero-principle>span{width:30px;height:30px;flex:0 0 30px;border-radius:50%;display:grid;place-items:center;background:#e8f1df;color:var(--green);font-weight:900}
+.zero-principle b{color:var(--green);font-size:13px}
+.zero-principle p{margin:3px 0 0;font-size:12px;line-height:1.6}
+.week-checklist{display:grid;gap:12px;margin-top:14px}
+.week-checklist label{display:flex;align-items:flex-start;gap:10px;margin:0;color:#465b4d;font-size:12px;line-height:1.55;font-weight:600}
+.week-checklist input{flex:0 0 auto;margin:3px 0 0;accent-color:#477a4d}
+.paper-calculator{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px;align-items:end}
+.paper-calculator p{font-size:12px;margin:0}
+.paper-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calcresult{grid-column:1/-1;background:#edf5e8;border:1px solid #e0ebd9;border-radius:13px;padding:13px 15px;color:#405b49;font-size:13px;line-height:1.6}
+.fraction-breakdown{margin:24px 0 18px;padding:22px;border:1px solid #e0e9dd;border-radius:20px;background:rgba(255,255,255,.82)}
+.fraction-head h3{margin:0 0 5px;color:var(--green);font-size:20px}
+.fraction-head p{margin:0 0 18px;font-size:12px}
+.fraction-list{display:grid;grid-template-columns:1fr 1fr;gap:13px 22px}
+.fraction-row>div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:12px;margin-bottom:5px}
+.fraction-row b{color:#4b6153;font-weight:700}
+.fraction-row strong{color:var(--green);white-space:nowrap}
+.fraction-track{height:8px;background:#edf2ea;border-radius:20px;overflow:hidden}
+.fraction-track span{display:block;height:100%;background:linear-gradient(90deg,#7fae6e,#b0ce8b);border-radius:20px}
+@media(max-width:800px){.zero-grid,.paper-calculator{grid-template-columns:1fr}.fraction-list{grid-template-columns:1fr}}
+@media(max-width:560px){.route-reliability,.paper-fields{grid-template-columns:1fr}.fraction-breakdown{padding:16px}.zero-grid{gap:12px}}
+
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="#home"><span class="leaf">🍃</span><span>ЭкоПомощник Югры</span></a><nav class="navlinks"><a href="#route">Подбор решения</a><a href="#assessment">Оценка объекта</a><a href="#region">Ресурсы Югры</a><a href="#about">О проекте</a></nav><a class="pill" href="#assessment">Начать оценку ↗</a></div></header>
+<a class="skip" href="#home">Перейти к содержанию</a>
+<header class="top"><div class="wrap nav"><a class="brand" href="#home"><span class="leaf">🍃</span><span>ЭкоПомощник Югры</span></a><nav id="mainnav" class="navlinks" aria-label="Основная навигация"><a href="#route">Подбор решения</a><a href="#assessment">Оценка объекта</a><a href="#region">Ресурсы Югры</a><a href="#zero-waste">Zero Waste</a><a href="#about">О проекте</a></nav><button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainnav">☰ Меню</button><a class="pill" href="#assessment">Начать оценку ↗</a></div></header>
 <main id="home">
 <section class="hero"><div class="wrap"><div class="hero-grid"><div><div class="eyebrow">Практичный экологический помощник</div><h1>Меньше отходов.<br><span>Больше понятных</span><br>решений.</h1><p class="lead">Оцените, как устроено обращение с отходами дома, в школе или организации. Разберитесь, что делать с конкретной вещью, и составьте реалистичный план действий.</p><div class="actions"><a class="btn primary" href="#assessment">Оценить объект →</a><a class="btn secondary" href="#route">Найти решение</a></div><div class="hero-note">✓ Без регистрации. Данные сохраняются только в вашем браузере.</div></div><div class="hero-art"><div class="ring"><div class="orb">🌿</div></div><div class="float f1">↻ Сначала повторно<small>использовать</small></div><div class="float f2">✓ Проверить маршрут<small>до передачи отходов</small></div></div></div><div class="stats"><div class="stat"><strong>8</strong><span>категорий предметных ситуаций</span></div><div class="stat"><strong>6</strong><span>потоков для первичной оценки</span></div><div class="stat"><strong>30</strong><span>дней в плане улучшений</span></div><div class="stat"><strong>Югра</strong><span>региональный контекст</span></div></div></div></section>
 <section class="section"><div class="wrap intro"><div><div class="kicker">Логика проекта</div><h2>Не всякий раздельный сбор означает переработку.</h2></div><div><p>Экологический совет полезен только тогда, когда его можно применить в конкретной ситуации. Важно учитывать материал, состояние вещи, местные условия приёма и возможность повторного использования.</p><p class="rule">Порядок действий начинается с предотвращения отходов и продления срока службы вещей — и только затем переходит к подтверждённой передаче материалов.</p></div></div></section>
@@ -156,19 +199,60 @@ body{background:#fcfdf9;color:var(--ink);font-family:Inter,ui-sans-serif,system-
 <div id="assessmentResult" class="output" hidden aria-live="polite"><div class="rowend"><div><div class="kicker">Результат самооценки</div><h3 id="resultTitle"></h3><p class="hint" id="resultMeta"></p></div><div class="actions"><button id="printBtn" class="btn light small" type="button">Печать</button><button id="exportBtn" class="btn light small" type="button">Экспорт JSON</button></div></div><div id="metrics" class="metrics"></div><div class="resultgrid"><div class="panel"><h4>Введённая масса по потокам</h4><div id="chart"></div><p id="chartNote" class="hint"></p></div><div class="panel"><h4>Приоритетные действия</h4><ol id="priorities" class="priorities"></ol></div></div><div class="panel" style="margin-top:14px"><h4>План на 30 дней</h4><div id="timeline" class="timeline"></div></div><div class="notice"><strong>Важно.</strong> K показывает долю потоков с ненулевой введённой массой среди шести учитываемых потоков. Это не доля переработанных отходов и не показатель эффективности переработки. Пустое поле означает отсутствие данных, а не нулевое образование отходов. Фактический результат подтверждается только сведениями о передаче и последующей обработке.</div><div class="rowend"><button id="saveBtn" class="btn primary" type="button">Сохранить в истории</button><span class="hint">История хранится только в этом браузере.</span></div></div>
 </div></div></section>
 <section class="section" id="model-example"><div class="wrap"><div class="model-example"><div><div class="eyebrow">Демонстрационный расчёт</div><h3>Как читать расчётные показатели</h3><p>Условный пример из рукописи: школьный объект, 25 человек, один месяц наблюдения. Это модельные данные, а не реальные замеры школы.</p></div><div class="model-values"><div class="model-value"><small>Общая масса M</small><strong>22,2 кг</strong></div><div class="model-value"><small>На одного человека q</small><strong>0,888 кг</strong></div><div class="model-value"><small>Потоки с массой &gt; 0, K</small><strong>100 %</strong></div></div></div></div></section>
+
+<section class="section" id="zero-waste"><div class="wrap">
+ <div class="section-head"><div><div class="kicker">04 / Практика Zero Waste</div><h2>Меньше отходов в школе, офисе и дома.</h2><p>Не «жить без мусора любой ценой», а последовательно сокращать то, что можно предотвратить, использовать повторно и передать по подтверждённому маршруту.</p></div><div class="count">7<br><small style="font-size:11px">дней на старт</small></div></div>
+ <div class="zero-grid">
+  <div class="card"><h3>Четыре принципа</h3>
+   <div class="zero-principle"><span>1</span><div><b>Отказаться</b><p>От одноразовых вещей, ненужной печати и лишней упаковки.</p></div></div>
+   <div class="zero-principle"><span>2</span><div><b>Сократить</b><p>Покупать по потребности, печатать с двух сторон, использовать общие принадлежности.</p></div></div>
+   <div class="zero-principle"><span>3</span><div><b>Использовать повторно</b><p>Многоразовая посуда, ремонт техники, повторное использование папок и коробок.</p></div></div>
+   <div class="zero-principle"><span>4</span><div><b>Сортировать</b><p>Только те фракции, для которых известен реальный получатель и условия передачи.</p></div></div>
+  </div>
+  <div class="card"><h3>План на первые 7 дней</h3><p class="hint">Отметьте выполненные шаги. Чек-лист работает на этой странице и не отправляет ответы на сервер.</p>
+   <div class="week-checklist">
+    <label><input type="checkbox"> Поставить рядом с обычной корзиной отдельную ёмкость для бумаги — только если есть подтверждённый получатель.</label>
+    <label><input type="checkbox"> Написать на ёмкости, что можно и нельзя туда класть.</label>
+    <label><input type="checkbox"> Назначить ответственного за передачу накопленного сырья.</label>
+    <label><input type="checkbox"> Начать записывать массу отходов или количество пакетов.</label>
+    <label><input type="checkbox"> Через неделю оценить загрязнение и удобство схемы.</label>
+   </div>
+  </div>
+ </div>
+ <div class="card paper-calculator"><div><div class="kicker">Небольшой расчёт</div><h3>Сколько бумаги можно не использовать?</h3><p>Сценарная оценка расхода бумаги. Это не расчёт экологического следа и не обещание фактической экономии.</p></div>
+  <div class="paper-fields"><div class="field"><label for="paperPacks">Пачек бумаги по 500 листов в месяц</label><input id="paperPacks" type="number" min="0" step="1" value="10"></div><div class="field"><label for="paperReduction">На сколько процентов реально сократить печать?</label><input id="paperReduction" type="number" min="0" max="100" step="1" value="20"></div></div>
+  <div id="paperResult" class="calcresult" aria-live="polite"></div>
+ </div>
+</div></section>
+
 <section class="section soft" id="region"><div class="wrap"><div class="kicker">03 / Региональный блок</div><h2>Проверяйте условия перед поездкой.</h2><p>Адреса, графики и перечни принимаемых фракций могут меняться. Уточняйте условия у организации перед передачей отходов.</p><div class="regional-stats">
 <div class="regional-stat"><small>ТКО вывезено за 2025 год</small><strong>475 095 т</strong><span>Объём, указанный региональным оператором АО «Югра-Экология».</span></div>
 <div class="regional-stat"><small>Направлено на сортировочные линии</small><strong>137 861 т</strong><span>Около 29 % от вывезенного объёма. Направление на сортировку не подтверждает переработку всего материала.</span></div>
-<div class="regional-stat"><small>Принято экоцентрами</small><strong>419 т</strong><span>Вторичное сырьё приняли четыре экоцентра сети «Югра Собирает».</span></div>
+<div class="regional-stat"><small>Принято экоцентрами</small><strong>419,1 т</strong><span>Вторичное сырьё приняли четыре экоцентра сети «Югра Собирает».</span></div>
 </div>
-<p class="regional-footnote">Показатели относятся к разным этапам и каналам обращения с отходами. Их нельзя механически складывать или трактовать как единый объём переработки. <a href="https://www.yugra-ecology.ru/news/v-yugre-cherez-sortirovochnye-linii-prohodit-29percent-othodov" target="_blank" rel="noopener">Источник: АО «Югра-Экология» ↗</a></p>
+<p class="regional-footnote">Данные опубликованы АО «Югра-Экология» 13 января 2026 года. Показатели относятся к разным этапам и каналам обращения с отходами. Их нельзя механически складывать или трактовать как единый объём переработки. <a href="https://www.yugra-ecology.ru/news/v-yugre-cherez-sortirovochnye-linii-prohodit-29percent-othodov" target="_blank" rel="noopener">Источник: АО «Югра-Экология» ↗</a></p>
+
+<div class="fraction-breakdown">
+ <div class="fraction-head"><h3>Что сдавали в экоцентры в 2025 году</h3><p>Масса вторсырья, принятого сетью экоцентров «Югра Собирает» по опубликованным данным.</p></div>
+ <div class="fraction-list">
+  <div class="fraction-row"><div><b>Бумага и картон</b><strong>236 755 кг</strong></div><div class="fraction-track"><span style="width:100%"></span></div></div>
+  <div class="fraction-row"><div><b>Стекло</b><strong>100 690 кг</strong></div><div class="fraction-track"><span style="width:42.5%"></span></div></div>
+  <div class="fraction-row"><div><b>Крышечки</b><strong>31 900 кг</strong></div><div class="fraction-track"><span style="width:13.5%"></span></div></div>
+  <div class="fraction-row"><div><b>Пластик</b><strong>31 149 кг</strong></div><div class="fraction-track"><span style="width:13.2%"></span></div></div>
+  <div class="fraction-row"><div><b>Батарейки</b><strong>14 530 кг</strong></div><div class="fraction-track"><span style="width:6.1%"></span></div></div>
+  <div class="fraction-row"><div><b>Металл</b><strong>2 676 кг</strong></div><div class="fraction-track"><span style="width:1.1%"></span></div></div>
+  <div class="fraction-row"><div><b>Техника</b><strong>1 371 кг</strong></div><div class="fraction-track"><span style="width:0.6%"></span></div></div>
+ </div>
+ <p class="regional-footnote">Это структура приёма вторсырья экоцентрами, а не общий состав всех отходов Югры. Она не показывает, какая доля всей массы ТКО была переработана.</p>
+</div>
+
 <div class="resourcegrid">
 <div class="resource"><span>⌖ Официальный перечень</span><b>Экоцентры «Югра Собирает»</b><small>Площадки, режим работы и принимаемые материалы.</small><a target="_blank" rel="noopener" href="https://sobiraet.yugra-ecology.ru/ecocenters">Открыть ресурс ↗</a></div>
 <div class="resource"><span>§ Муниципальный документ</span><b>Порядок накопления ТКО в Мегионе</b><small>Правила накопления, включая раздельное.</small><a target="_blank" rel="noopener" href="https://base.garant.ru/74245576/">Посмотреть ↗</a></div>
 <div class="resource"><span>⌂ Муниципальный документ</span><b>Правила благоустройства Нижневартовска</b><small>Требования к содержанию территории и отходам.</small><a target="_blank" rel="noopener" href="https://www.n-vartovsk.ru/town/devel_territory/pravila_blag/">Посмотреть ↗</a></div>
 <div class="resource"><span>▤ Региональный документ</span><b>Территориальная схема Югры</b><small>Сведения о региональной системе обращения с отходами.</small><a target="_blank" rel="noopener" href="https://base.garant.ru/413020125/">Посмотреть ↗</a></div>
 </div><div class="warning">Наличие пункта в справочном источнике не гарантирует, что конкретная фракция принимается сегодня. Перед поездкой уточните адрес, режим и условия приёма.</div></div></section>
-<section class="section" id="history"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Локальные данные</div><h2>История работы с платформой</h2><p>Оценки и сохранённые решения доступны только в этом браузере на этом устройстве.</p></div><div class="history-actions"><button id="exportHistory" class="btn light small" type="button">Экспорт истории JSON</button><button id="clearHistory" class="btn light small" type="button">Очистить историю</button></div></div><div class="history-grid"><div class="history-card"><h3>Оценки объектов</h3><div id="history" class="card"><p class="hint">Пока нет сохранённых результатов.</p></div></div><div class="history-card"><h3>Решения по отдельным предметам</h3><div id="routeHistory" class="card"><p class="hint">Пока нет сохранённых решений.</p></div></div></div></div></section>
+<section class="section" id="history"><div class="wrap"><div class="section-head"><div><div class="kicker">04 / Локальные данные</div><h2>История работы с платформой</h2><p>Оценки и сохранённые решения доступны только в этом браузере на этом устройстве.</p></div><div class="history-actions"><button id="exportHistory" class="btn light small" type="button">Экспорт истории JSON</button><button id="clearHistory" class="btn light small" type="button">Очистить историю</button></div></div><div class="history-grid"><div class="history-card"><h3>Оценки объектов</h3><div id="assessmentHistory" class="card"><p class="hint">Пока нет сохранённых результатов.</p></div></div><div class="history-card"><h3>Решения по отдельным предметам</h3><div id="routeHistory" class="card"><p class="hint">Пока нет сохранённых решений.</p></div></div></div></div></section>
 <section class="section soft" id="about"><div class="wrap intro"><div><div class="kicker">05 / О проекте</div><h2>Понятный маршрут вместо общего совета.</h2></div><div><p>«ЭкоПомощник Югры» — учебный проект на стыке экологии и цифровых технологий. Он помогает собрать исходные сведения, увидеть пробелы в организации обращения с отходами и выбрать первые шаги.</p><p><strong>Основные принципы:</strong> предотвращение образования отходов, повторное использование, проверка маршрута передачи и честное отображение неизвестных данных.</p><p class="hint">Платформа использует заранее заданные правила и не заменяет консультацию регионального оператора, муниципальных служб или профильных организаций. Информация носит справочный характер.</p></div></div></section>
 </main><footer class="footer"><div class="wrap footinner"><strong>ЭкоПомощник Югры</strong><span class="muted">Учебный проект · Данные оценок хранятся локально</span><a href="#home">Наверх ↑</a></div></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script>
@@ -176,90 +260,256 @@ body{background:#fcfdf9;color:var(--ink);font-family:Inter,ui-sans-serif,system-
 const $=s=>document.querySelector(s);
 const massLabels=['Бумага и картон','Пластик','Стекло и металл','Пищевые остатки','Смешанные отходы','Опасные и электронные'];
 let latest=null,toastTimer;
-const routeText={
-batteries:{first:'Не выбрасывайте батарейки и аккумуляторы в обычный мусор и не разбирайте их.',good:'Храните элементы питания отдельно, в сухом месте, исключая контакт клемм с металлом. Перед передачей уточните, какие типы элементов принимает пункт.',repair:'Не пытайтесь самостоятельно вскрывать или ремонтировать аккумулятор. Если он целый, уточните безопасные условия временного хранения и приёма.',damaged:'Повреждённый, вздувшийся или протекающий элемент питания может быть опасен. Не прокалывайте, не сжимайте и не смешивайте его с обычными отходами. Уточните безопасный порядок действий у профильной организации.',unknown:'Установите тип и состояние элемента питания. При сомнениях не вскрывайте его и уточните безопасный маршрут у профильной организации.'},
-electronics:{first:'До утилизации проверьте возможность продления срока службы устройства.',good:'Рассмотрите дальнейшее использование, передачу другому владельцу или продажу. Перед передачей удалите личные данные и проверьте комплектность.',repair:'Оцените возможность ремонта и сравните его с практической ценностью устройства. Не выбрасывайте технику, пока не проверен вариант восстановления.',damaged:'Не разбирайте устройство самостоятельно, особенно если повреждён аккумулятор. Уточните у принимающей организации требования к передаче неисправной техники.',unknown:'Определите тип устройства, наличие аккумулятора и характер неисправности. До уточнения не разбирайте корпус.'},
-textile:{first:'Сначала оцените возможность повторного использования.',good:'Чистую и пригодную вещь можно продолжить носить, передать другому человеку или отдать в подтверждённый пункт сбора.',repair:'Рассмотрите ремонт: замену фурнитуры, штопку или восстановление подошвы. После ремонта вещь можно использовать дольше.',damaged:'Разделите пригодные и непригодные части. Уточните, принимает ли конкретный пункт текстиль в таком состоянии: не все площадки берут ветошь и сильно загрязнённые вещи.',unknown:'Проверьте состав и состояние вещи, затем уточните требования выбранного получателя.'},
-packaging:{first:'Проверьте маркировку, состав упаковки и требования принимающей организации.',good:'Если упаковка чистая и сухая, отделите её от смешанных отходов только при наличии подтверждённого маршрута приёма.',repair:'Удалите остатки содержимого и оцените, можно ли использовать тару повторно. Не тратьте воду и энергию на избыточную очистку, если приём такой упаковки не подтверждён.',damaged:'Смешанные материалы, сильно загрязнённую и многослойную упаковку не следует автоматически относить к перерабатываемому сырью. Проверьте маркировку и условия приёма.',unknown:'Найдите маркировку материала. Если определить состав не удаётся, не обещайте себе переработку — уточните условия у получателя.'},
-paper:{first:'Для бумажного сырья важны сухость и отсутствие сильного загрязнения.',good:'Соберите чистую сухую бумагу отдельно, удалите непринимаемые элементы и уточните правила конкретного пункта приёма.',repair:'Просушите материал, если это безопасно и возможно. Проверьте, можно ли использовать листы повторно для черновиков.',damaged:'Мокрая, жирная или сильно загрязнённая бумага может не приниматься как вторсырьё. Не смешивайте её с чистой фракцией.',unknown:'Уточните состояние и вид материала: ламинированная бумага, чеки и комбинированная упаковка могут иметь особые ограничения.'},
-glass:{first:'Разные виды стекла не всегда принимаются вместе.',good:'Бутылки и банки храните отдельно, соблюдая требования к крышкам и подготовке. Уточните, принимает ли выбранный пункт соответствующий вид стекла.',repair:'По возможности используйте целую тару повторно. Перед сдачей проверьте, нужно ли снимать крышки и этикетки.',damaged:'Осколки упакуйте так, чтобы исключить травмы, и подпишите упаковку. Не помещайте их в контейнер для целой тары, если это запрещено правилами площадки.',unknown:'Определите, что это: тара, оконное, жаропрочное или иное стекло. Не все эти материалы принимаются одним способом.'},
-bulky:{first:'Крупный предмет не обязательно сразу становится отходом.',good:'Рассмотрите ремонт, продажу, передачу или повторное использование. Для крупногабаритного вывоза проверьте муниципальные правила.',repair:'Оцените ремонт и возможность передачи вещи мастерской или другому пользователю.',damaged:'Не оставляйте крупную вещь у обычного контейнера, если для неё предусмотрен отдельный порядок вывоза. Уточните правила у управляющей или муниципальной организации.',unknown:'Определите габариты, материал и наличие опасных компонентов; уточните допустимый способ вывоза.'},
-food:{first:'Лучший способ обращения с пищевыми отходами — не допускать их образования.',good:'Планируйте покупки и порции, храните продукты с учётом сроков годности. Пригодную еду можно использовать или передать с соблюдением санитарных требований.',repair:'Пересмотрите объёмы закупки, хранения и приготовления. Отделяйте съедобные продукты от несъедобных остатков.',damaged:'Испорченные продукты нельзя передавать для употребления. Уточните допустимый способ обращения с такими отходами для вашего объекта и местных условий.',unknown:'Установите источник остатков: закупка, хранение, приготовление или тарелочные отходы. Это поможет подобрать меры предотвращения.'}
+
+const routeFields = {
+ batteries:[
+  {id:"kind",label:"Что именно у вас?",opts:[["aa","Пальчиковые / мизинчиковые батарейки"],["coin","Батарейка-таблетка"],["phone","Аккумулятор телефона / ноутбука"],["tool","Аккумулятор инструмента"],["other","Другой или неизвестный элемент"]]},
+  {id:"state",label:"Состояние элемента",opts:[["intact","Целый, сухой"],["used","Разряжен, но целый"],["damaged","Вздут, протекает, нагревается или повреждён"]]},
+  {id:"quantity",label:"Количество",opts:[["one","1–5 штук"],["many","6–20 штук"],["box","Больше 20"]]}
+ ],
+ electronics:[
+  {id:"kind",label:"Какое устройство?",opts:[["phone","Телефон / планшет"],["computer","Ноутбук / компьютер"],["small","Мелкая техника"],["large","Крупная бытовая техника"],["cable","Провода / зарядные устройства"]]},
+  {id:"state",label:"Состояние устройства",opts:[["working","Полностью работает"],["fault","Работает с неисправностью"],["dead","Не включается / разбито"],["unsafe","Аккумулятор вздулся, устройство греется или повреждено"]]},
+  {id:"data",label:"Есть ли личные данные?",opts:[["yes","Да, есть фото, аккаунты или документы"],["no","Нет / уже удалены"],["na","Не относится к устройству с памятью"]]}
+ ],
+ textile:[
+  {id:"kind",label:"Что хотите передать?",opts:[["clothes","Одежда"],["shoes","Обувь"],["linen","Постельное бельё / полотенца"],["fabric","Лоскуты / сильно изношенный текстиль"]]},
+  {id:"state",label:"Состояние вещи",opts:[["new","Чистая, целая, пригодна к использованию"],["repair","Небольшой дефект, можно починить"],["worn","Сильно изношена, но чистая"],["dirty","Мокрая, заплесневелая или загрязнена химикатами"]]},
+  {id:"pair",label:"Для обуви: есть полная пара?",opts:[["yes","Да, пара полная"],["no","Нет, только один предмет"],["na","Не обувь"]]}
+ ],
+ packaging:[
+  {id:"kind",label:"Какая маркировка указана?",opts:[["pet","ПЭТ (1)"],["hdpe","HDPE / ПНД (2)"],["pp","PP / ПП (5)"],["other","Другой номер / маркировки нет"],["mixed","Многослойная / комбинированная упаковка"]]},
+  {id:"state",label:"Насколько упаковка чистая?",opts:[["clean","Пустая, чистая, сухая"],["rinse","Есть остатки еды или жидкости"],["dirty","Сильно загрязнена жиром, химией или содержимым"]]},
+  {id:"form",label:"Какой это предмет?",opts:[["bottle","Бутылка / флакон"],["film","Плёнка / пакет"],["tray","Лоток / контейнер"],["carton","Комбинированная упаковка"]]}
+ ],
+ paper:[
+  {id:"kind",label:"Что именно?",opts:[["office","Офисная бумага / тетради"],["cardboard","Гофрокартон / коробки"],["newspaper","Газеты / журналы"],["receipt","Чеки"],["napkin","Салфетки / полотенца"],["laminated","Ламинированная / вощёная бумага"]]},
+  {id:"state",label:"Состояние бумаги",opts:[["clean","Чистая и сухая"],["wet","Мокрая"],["greasy","Жирная / с остатками пищи"],["mold","С плесенью"]]},
+  {id:"amount",label:"Количество",opts:[["small","Несколько листов"],["bag","Пакет / стопка"],["box","Несколько коробок"]]}
+ ],
+ glass:[
+  {id:"kind",label:"Какой предмет?",opts:[["bottle","Бутылка"],["jar","Банка"],["window","Оконное стекло"],["mirror","Зеркало"],["heat","Жаропрочная посуда / керамика"]]},
+  {id:"state",label:"Состояние",opts:[["whole","Целое"],["broken","Разбито / есть острые осколки"],["dirty","С остатками содержимого"]]},
+  {id:"color",label:"Цвет бутылки / банки",opts:[["clear","Прозрачное"],["green","Зелёное"],["brown","Коричневое"],["na","Не бутылка / не знаю"]]}
+ ],
+ bulky:[
+  {id:"kind",label:"Что именно?",opts:[["furniture","Мебель"],["mattress","Матрас"],["appliance","Крупная бытовая техника"],["door","Дверь / сантехника / крупная деталь"]]},
+  {id:"state",label:"Состояние",opts:[["usable","Можно использовать"],["repair","Нужен ремонт"],["waste","Непригодно / сломано"]]},
+  {id:"size",label:"Какие габариты?",opts:[["carry","Можно безопасно вынести с помощником"],["large","Нужны несколько человек / грузовой транспорт"]]}
+ ],
+ food:[
+  {id:"kind",label:"Что осталось?",opts:[["edible","Продукты ещё пригодны к употреблению"],["peels","Овощные и фруктовые очистки"],["cooked","Приготовленная еда / остатки блюд"],["animal","Мясо, рыба, молочные продукты"],["oil","Растительное масло / жир"]]},
+  {id:"state",label:"Состояние продуктов",opts:[["fresh","Свежие / безопасные"],["expired","Испорчены или есть признаки порчи"],["unknown","Не уверен(а) в безопасности"]]},
+  {id:"place",label:"Где образовались остатки?",opts:[["home","Дома"],["school","В школе / офисе / столовой"],["garden","На даче / в частном доме"]]}
+ ]
 };
-const routeFields={
-batteries:[
- {id:"routeType",label:"Тип элемента питания",options:[["household","Бытовая батарейка"],["rechargeable","Аккумулятор"]]},
- {id:"routeState",label:"Состояние элемента питания",options:[["good","Внешне целый"],["damaged","Повреждён, вздут или протекает"],["unknown","Неизвестно"]]}
-],
-electronics:[
- {id:"routeType",label:"Тип устройства",options:[["small","Небольшое устройство"],["large","Крупная бытовая техника"],["other","Другое"]]},
- {id:"routeState",label:"Работоспособность",options:[["good","Работает"],["repair","Можно попробовать отремонтировать"],["damaged","Не работает / повреждено"],["unknown","Неизвестно"]]}
-],
-textile:[
- {id:"routeType",label:"Вид текстиля",options:[["clothes","Одежда"],["shoes","Обувь"],["home","Домашний текстиль"]]},
- {id:"routeState",label:"Состояние вещи",options:[["good","Можно использовать дальше"],["repair","Требуется ремонт"],["damaged","Непригодна к носке"],["unknown","Неизвестно"]]}
-],
-packaging:[
- {id:"routeType",label:"Материал / маркировка",options:[["known","Маркировка известна"],["unknown","Маркировка неизвестна"],["mixed","Смешанный материал"]]},
- {id:"routeState",label:"Состояние упаковки",options:[["good","Чистая и сухая"],["damaged","Загрязнённая или влажная"],["unknown","Неизвестно"]]}
-],
-paper:[
- {id:"routeType",label:"Вид материала",options:[["cardboard","Картон"],["office","Бумага"],["mixed","Смешанная бумажная упаковка"]]},
- {id:"routeState",label:"Состояние бумаги",options:[["good","Чистая и сухая"],["damaged","Влажная или сильно загрязнена"],["unknown","Неизвестно"]]}
-],
-glass:[
- {id:"routeType",label:"Тип стекла",options:[["container","Бутылка или банка"],["window","Листовое / оконное стекло"],["other","Другое"]]},
- {id:"routeState",label:"Состояние стекла",options:[["good","Целое"],["damaged","Разбитое"],["unknown","Неизвестно"]]}
-],
-bulky:[
- {id:"routeType",label:"Тип крупного предмета",options:[["furniture","Мебель"],["appliance","Крупная техника"],["other","Другое"]]},
- {id:"routeState",label:"Состояние предмета",options:[["good","Можно использовать"],["repair","Требуется ремонт"],["damaged","Непригоден к использованию"],["unknown","Неизвестно"]]}
-],
-food:[
- {id:"routeType",label:"Источник остатков",options:[["purchase","Покупки и хранение"],["kitchen","Приготовление пищи"],["serving","Порции и тарелки"]]},
- {id:"routeState",label:"Состояние продуктов / остатков",options:[["good","Продукт ещё пригоден к употреблению"],["repair","Остатки приготовления"],["damaged","Испорченные пищевые остатки"],["unknown","Неизвестно"]]}
-]
-};
+const routeCategoryNames={batteries:"Батарейки и аккумуляторы",electronics:"Электроника и техника",textile:"Одежда, обувь и текстиль",packaging:"Упаковка и пластик",paper:"Бумага и картон",glass:"Стекло",bulky:"Мебель и крупногабаритные вещи",food:"Пищевые отходы"};
+const ROUTE_SOURCE_URLS={centers:"https://sobiraet.yugra-ecology.ru/ecocenters",contacts:"https://www.yugra-ecology.ru/contacts",rules:"https://www.n-vartovsk.ru/town/devel_territory/pravila_blag/"};
 let latestRoute=null;
 const ROUTE_HISTORY_KEY="ekoPomoshchnikRouteHistoryV1";
+
 function renderRouteFields(){
- const key=$("#category").value;
- $("#routeExtraFields").innerHTML=routeFields[key].map(field=>'<div class="route-detail"><label for="'+field.id+'">'+field.label+'</label><select id="'+field.id+'">'+field.options.map(([value,label])=>'<option value="'+value+'">'+label+'</option>').join("")+'</select></div>').join("");
- $("#routeResult").hidden=true;
- latestRoute=null;
+ const fields=routeFields[$("#category").value]||[];
+ $("#routeExtraFields").innerHTML=fields.map((field,index)=>
+  '<div class="route-detail"><label for="route_'+field.id+'">'+(index+1)+'. '+escapeHtml(field.label)+'</label><select id="route_'+field.id+'">'+
+  field.opts.map(option=>'<option value="'+escapeHtml(option[0])+'">'+escapeHtml(option[1])+'</option>').join("")+'</select></div>'
+ ).join("");
+ $("#routeResult").hidden=true;latestRoute=null;
 }
 $("#category").addEventListener("change",renderRouteFields);
 renderRouteFields();
+
+function getRouteSources(kind,city){
+ if(kind==="centers")return [{url:ROUTE_SOURCE_URLS.centers,label:"Официальный каталог пунктов приёма «Югра Собирает»",note:"Сверьте конкретную фракцию, адрес и график. Наличие экоцентра не означает, что он принимает любой предмет."}];
+ if(kind==="contacts")return [{url:ROUTE_SOURCE_URLS.contacts,label:"Официальные контакты АО «Югра-Экология»",note:"Единая справочная: 8 800 222-11-86. Назовите вид предмета и его состояние."}];
+ if(kind==="rules"&&city==="Нижневартовск")return [{url:ROUTE_SOURCE_URLS.rules,label:"Правила благоустройства Нижневартовска",note:"Документ относится к Нижневартовску. Адрес площадки и график для конкретного дома уточняйте отдельно."}];
+ return [];
+}
+
+function makeRoute(category,a,city,recipient){
+ const nizh=city==="Нижневартовск";
+ let r={title:"Рекомендуемая последовательность",level:"Общая рекомендация",steps:[],avoid:"Не считайте материал переработанным до подтверждённой передачи.",where:"Уточните местный порядок обращения с этим предметом.",sourceKind:"none",urgent:false};
+ if(category==="batteries"){
+  if(a.state==="damaged"){
+   r.title="Повреждённый элемент питания";r.level="Безопасность прежде всего";
+   r.steps=["Не заряжайте, не используйте и не пытайтесь разбирать элемент питания.","Не сдавливайте и не прокалывайте корпус; не кладите его россыпью к другим батарейкам.","Не помещайте повреждённый элемент в обычный контейнер или общий контейнер для целых батареек.","Свяжитесь с АО «Югра-Экология» по телефону 8 800 222-11-86, опишите тип элемента и признаки повреждения. До получения инструкции не направляйтесь с ним в обычный пункт приёма."];
+   r.avoid="Не нагревать, не вскрывать, не прокалывать, не заряжать и не перевозить в пункт приёма без предварительной инструкции.";
+   r.where="При дыме, возгорании или активном нагреве отойдите на безопасное расстояние и вызовите 112. В остальных случаях сначала получите инструкцию у регионального оператора: 8 800 222-11-86.";
+   r.sourceKind="contacts";r.urgent=true;
+  }else{
+   r.title="Целые батарейки или аккумуляторы";r.level="Отдельный сбор с проверкой типа элемента";
+   r.steps=["Храните элементы отдельно от бытового мусора, в сухом месте и так, чтобы они не соприкасались с металлическими предметами.","Не вскрывайте корпус и не разбирайте аккумулятор. Для элементов с открытыми контактами исключите их случайное соприкосновение друг с другом.","Перед передачей назовите принимающей организации тип элемента: бытовая батарейка, аккумулятор телефона, ноутбука или инструмента.",a.quantity==="box"?"При количестве более 20 штук заранее сообщите объём и уточните требования к упаковке.":"Не смешивайте разные типы элементов, если принимающая организация просит разделять их."];
+   r.avoid="Не выбрасывать в обычный контейнер, не раздавливать, не сжигать и не вскрывать.";
+   r.where="Проверьте официальный каталог «Югра Собирает» и заранее уточните, принимается ли именно ваш тип элемента. Справочная АО «Югра-Экология»: 8 800 222-11-86.";
+   r.sourceKind="centers";
+  }
+ }else if(category==="electronics"){
+  if(a.state==="unsafe"){
+   r.title="Устройство с повреждённым или перегревающимся аккумулятором";r.level="Особая осторожность";
+   r.steps=["Не подключайте устройство к зарядке и выключите его только если это можно сделать без риска.","Не нажимайте на корпус, не прокалывайте его и не пытайтесь извлечь аккумулятор самостоятельно.","Не помещайте устройство в контейнер для ТКО или обычный сбор электроники.","Получите инструкцию по безопасному обращению у регионального оператора по телефону 8 800 222-11-86. При дыме, возгорании или активном нагреве отойдите и вызовите 112."];
+   r.avoid="Не заряжать, не вскрывать, не сдавливать и не сдавать в обычный пункт без предварительной инструкции.";
+   r.where="Сначала решите вопрос безопасности, затем уточните специализированный маршрут. Не считайте стандартный экоцентр подходящим местом для повреждённого устройства.";
+   r.sourceKind="contacts";r.urgent=true;
+  }else{
+   r.title=a.state==="working"?"Исправная техника: продлить срок использования":"Неисправная техника: ремонт или специализированный сбор";
+   r.level=a.state==="working"?"Повторное использование — приоритет":"Проверить ремонт до передачи";
+   r.steps=a.state==="working"?["Продолжайте пользоваться устройством, пока оно выполняет свою задачу.","Если вещь больше не нужна, рассмотрите адресную передачу, продажу или повторное использование.","Перед передачей устройства с памятью сохраните нужные файлы, выйдите из аккаунтов и удалите личные данные.","Если повторное использование невозможно, уточните у оператора, где принимают именно такой вид электронного оборудования."]:["Не выбрасывайте технику в контейнер для обычных отходов.","Получите диагностику и оцените, целесообразен ли ремонт.","Если ремонт невозможен, уточните у регионального оператора маршрут для этого типа техники.","Перед передачей устройства с памятью удалите личные данные, выйдите из аккаунтов и выполните сброс настроек, если устройство включается."];
+   if(a.data==="yes"&&a.kind!=="cable")r.steps.splice(r.steps.length-1,0,"Сохраните нужные файлы, удалите SIM-карту и карту памяти, отвяжите аккаунты и выполните сброс настроек, если устройство работает.");
+   r.avoid="Не разбирать технику самостоятельно, особенно если внутри есть аккумулятор; не отправлять её в обычный контейнер.";
+   r.where="Позвоните в справочную АО «Югра-Экология» 8 800 222-11-86 и назовите вид техники. Не везите устройство в экоцентр, пока не подтвердите, что он принимает именно эту категорию.";
+   r.sourceKind="contacts";
+  }
+ }else if(category==="textile"){
+  if(a.state==="dirty"){
+   r.title="Загрязнённый или заплесневелый текстиль";r.level="Не передавать другим людям";
+   r.steps=["Не упаковывайте влажную вещь вместе с чистой одеждой и не передавайте её как пригодную к носке.","Не отдавайте вещь в благотворительный сбор, если на ней есть плесень или химическое загрязнение.","Обычный непригодный бытовой текстиль направляйте по местной схеме ТКО; не кладите его в контейнер для сухого вторсырья.","При химическом или неизвестном опасном загрязнении сначала уточните порядок у регионального оператора."];
+   r.avoid="Не сдавать загрязнённую вещь как пригодную одежду и не смешивать её с чистым текстилем.";
+   r.where=nizh?"В Нижневартовске сверяйтесь с муниципальными правилами и маркировкой контейнерной площадки. Для опасного загрязнения получите отдельную инструкцию.":"Порядок для бытового текстиля зависит от правил вашего населённого пункта; подтвердите его у управляющей организации или регионального оператора.";
+   r.sourceKind=nizh?"rules":"contacts";r.urgent=true;
+  }else if(a.kind==="shoes"&&a.pair==="no"){
+   r.title="Одиночный предмет обуви";r.level="Не передавать как полноценную пару";
+   r.steps=["Проверьте, можно ли восстановить или использовать предмет отдельно.","Не указывайте в объявлении, что это полная пара; честно опишите состояние и комплектность.","Если адресная передача невозможна, уточните, есть ли подходящий сбор для такого состояния обуви."];
+   r.avoid="Не помещать одиночную обувь в пункт сбора, который принимает только чистые парные изделия.";
+   r.where="Гарантированный пункт переработки текстиля здесь не заявляется. Приоритет — ремонт или адресная передача с точным описанием.";
+  }else if(a.state==="new"){
+   r.title="Чистая вещь, пригодная к использованию";r.level="Повторное использование — приоритет";
+   r.steps=["Постирайте вещь при необходимости и полностью высушите её.","Проверьте швы, молнии, пуговицы и подошву; обувь передавайте чистой и парной.","Сфотографируйте предмет и разместите объявление о бесплатной передаче либо предложите его знакомым или организации.","Согласуйте время передачи лично; не оставляйте пакет на улице или у контейнера."];
+   r.avoid="Не оставлять вещи у контейнера и не считать любой контейнер для текстиля действующим без проверки его правил.";
+   r.where="Адресная передача новому владельцу продлевает срок службы вещи и не требует предполагать наличие пункта переработки.";
+  }else{
+   r.title="Ремонтопригодный или изношенный текстиль";r.level="Продлить срок службы";
+   r.steps=[a.state==="repair"?"Устраните небольшой дефект: замените пуговицу, зашейте шов или отремонтируйте обувь.":"Оцените, можно ли использовать вещь повторно или применить её как ветошь.","Если вещь чистая и пригодна, передайте её адресно с честным описанием состояния и дефектов.","Если повторное использование невозможно, держите сухой текстиль отдельно от чистого вторсырья.","Не помещайте текстиль в контейнер для бумаги, стекла или пластика; уточните местный способ удаления непригодной вещи."];
+   r.avoid="Не передавать мокрый, грязный или заплесневелый текстиль и не маркировать его как пригодный.";
+   r.where="Отдельный гарантированный пункт текстильной переработки не заявляется. Практический маршрут — ремонт, адресная передача или местная система ТКО.";
+   r.sourceKind=nizh?"rules":"none";
+  }
+ }else if(category==="packaging"){
+  const known=["pet","hdpe","pp"].includes(a.kind);
+  if(a.state==="dirty"){
+   r.title="Сильно загрязнённая упаковка";r.level="Не смешивать с чистым вторсырьём";
+   r.steps=["Не сдавайте сильно загрязнённую упаковку как чистое вторсырьё.",a.kind==="other"||a.kind==="mixed"?"Не пытайтесь определить перерабатываемость по внешнему виду; сначала выясните состав упаковки.":"Удалите обычные пищевые остатки только если это можно сделать безопасно и без чрезмерного расхода воды.","Не промывайте тару с неизвестными химическими остатками и не смешивайте её с пищевой упаковкой.","Для непригодной к очистке бытовой упаковки используйте местную схему обращения с ТКО."];
+   r.avoid="Не класть сильно загрязнённую упаковку в контейнер для чистого вторсырья и не смывать неизвестные химические остатки.";
+   r.where="Проверьте маркировку и местные правила. Если содержимое было химическим или опасным, запросите отдельную инструкцию у регионального оператора.";
+   r.sourceKind="contacts";
+  }else{
+   r.title=known?"Пластиковая упаковка с известной маркировкой":"Упаковка неизвестного или комбинированного состава";r.level="Подготовить и подтвердить материал";
+   r.steps=["Полностью опорожните упаковку; снимите легко удаляемые остатки содержимого.","Если остались обычные пищевые следы, используйте небольшое количество воды, затем дайте упаковке высохнуть.","Разделяйте крышку, этикетку и корпус только если это легко сделать и этого требует принимающая организация.",known?"Маркировка ПЭТ, ПНД или ПП помогает определить полимер, но сама по себе не гарантирует приём.":"Не делайте вывод о перерабатываемости по внешнему виду: многослойная и неизвестная маркировка требует уточнения.","Перед сдачей проверьте, указан ли этот вид упаковки в перечне конкретного пункта."];
+   r.avoid="Не класть грязную упаковку к чистому сырью; не считать маркировку пластика гарантией его приёма.";
+   r.where="Проверьте официальный перечень «Югра Собирает» и маркировку конкретного контейнера. Если выбранная фракция там не указана, не заявляйте её как принятую на переработку.";
+   r.sourceKind="centers";
+  }
+ }else if(category==="paper"){
+  const suitable=["office","cardboard","newspaper"].includes(a.kind)&&a.state==="clean";
+  r.title=suitable?"Чистая макулатура":"Бумага, не подходящая для обычной макулатуры";r.level=suitable?"Подготовить к раздельному сбору":"Отделить пригодную часть";
+  r.steps=suitable?["Уберите пищевые остатки, пластиковые файлы и посторонние предметы.","Снимите крупные пластиковые пружины и обложки, если это можно сделать быстро.","Картон разберите и сложите плоско; бумагу соберите в сухую пачку.","Передайте материал только в контейнер или пункт, где явно указана бумага или картон."]:["Не смешивайте мокрую, жирную, заплесневелую, ламинированную бумагу, чеки и салфетки с чистой макулатурой.","Отделите сухую и чистую часть, если она есть, и подготовьте её отдельно.","Непригодную для макулатуры часть направьте по местной схеме обращения с ТКО."];
+  r.avoid="Не сдавать мокрую, жирную, загрязнённую или ламинированную бумагу как обычную макулатуру.";
+  r.where=suitable?(nizh?"В Нижневартовске проверьте перечень фракций экоцентра «Югра Собирает»; адрес площадки в городе — ул. Комсомольское озеро, 2. Перед поездкой сверьте, принимается ли именно ваш вид бумаги и актуальный график.":"Проверьте каталог экоцентров Югры и местные условия; наличие пункта в каталоге не гарантирует приём каждой бумажной фракции."):"Не помещайте непригодную бумагу в поток сухого вторсырья; соблюдайте местную схему обращения с ТКО.";
+  r.sourceKind=suitable?"centers":(nizh?"rules":"none");
+ }else if(category==="glass"){
+  const container=["bottle","jar"].includes(a.kind),intact=a.state!=="broken";
+  if(container&&intact){
+   r.title="Стеклянная бутылка или банка";r.level="Подготовить тару и сверить список приёма";
+   r.steps=["Полностью опорожните бутылку или банку.","При необходимости удалите остатки содержимого, затем дайте таре высохнуть.","Отделите крышку и пробку, если этого требует выбранный пункт; целую тару не разбивайте.","Перед сдачей проверьте, указана ли стеклянная тара в перечне принимаемых фракций."];
+   r.avoid="Не смешивать бутылочное стекло с зеркалами, оконным стеклом, керамикой и жаропрочной посудой.";
+   r.where="Проверьте официальный перечень экоцентров «Югра Собирает». В Нижневартовске адрес площадки — ул. Комсомольское озеро, 2; конкретную фракцию и график проверьте перед поездкой.";
+   r.sourceKind="centers";
+  }else{
+   r.title=a.state==="broken"?"Разбитое стекло и осколки":"Не тарное стекло";r.level="Исключить травмы и ошибочную сортировку";
+   r.steps=["Не кладите оконное стекло, зеркало, керамику или жаропрочную посуду в контейнер для бутылок и банок.",a.state==="broken"?"Соберите осколки щёткой и совком, не руками; поместите их в прочную закрытую тару, исключающую порезы.":"Не разбивайте предмет и не смешивайте его с тарным стеклом.","Уточните порядок передачи или удаления у управляющей организации / регионального оператора.","Не оставляйте осколки россыпью у контейнерной площадки."];
+   r.avoid="Не брать острые осколки голыми руками и не класть неподходящее стекло в контейнер для бутылок и банок.";
+   r.where="Для не тарного стекла и осколков сначала согласуйте способ передачи с управляющей организацией или оператором по телефону 8 800 222-11-86.";
+   r.sourceKind="contacts";r.urgent=a.state==="broken";
+  }
+ }else if(category==="bulky"){
+  if(a.state!=="waste"){
+   r.title="Крупная вещь, пригодная к повторному использованию";r.level="Не превращать вещь в отход раньше времени";
+   r.steps=["Сделайте фотографии, укажите размеры, состояние и все дефекты.",a.state==="repair"?"Оцените ремонт и уточните его стоимость до передачи вещи.":"Проверьте, кому вещь может пригодиться без ремонта.","Предложите бесплатную передачу знакомым, организации или через объявление.","Согласуйте самовывоз и не оставляйте предмет у контейнерной площадки."];
+   if(a.size==="large")r.steps.splice(2,0,"Для тяжёлого предмета заранее договоритесь о безопасном выносе и транспорте; не перемещайте его в одиночку.");
+   r.avoid="Не выставлять мебель на улице без согласования и не перекрывать проходы.";
+   r.where="Адресная передача новому владельцу или ремонт позволяют продлить срок службы без поиска пункта переработки.";
+  }else{
+   r.title="Крупногабаритный отход";r.level="Организовать правильный вывоз";
+   r.steps=["Не помещайте крупный предмет в обычный контейнер и не оставляйте его рядом с площадкой.","Уточните у управляющей организации, где находится площадка для крупногабаритных отходов именно вашего дома и когда проводится вывоз.","Если предмет тяжёлый или крупный, согласуйте помощь и транспорт; не разбирайте тяжёлые конструкции в одиночку.","Выставляйте предмет только в согласованное место и время."];
+   r.avoid="Не оставлять крупногабаритный предмет у обычного контейнера вне установленной площадки.";
+   r.where=nizh?"Правила благоустройства Нижневартовска выделяют крупногабаритные отходы отдельно. Конкретную площадку и график для вашего дома сообщает управляющая организация.":"Уточните местную схему крупногабаритного вывоза у управляющей организации или регионального оператора.";
+   r.sourceKind=nizh?"rules":"contacts";
+  }
+ }else if(category==="food"){
+  if(a.kind==="edible"&&a.state==="fresh"){
+   r.title="Еда, пригодная к употреблению";r.level="Предотвратить образование отхода";
+   r.steps=["Используйте продукт в ближайшем приёме пищи, соблюдая условия хранения и срок годности.","Если продукт не нужен вам, передавайте его другому человеку только при уверенности в безопасности, целой упаковке и соблюдении температурного режима.","На будущее планируйте покупки и храните продукты по маркировке производителя."];
+   r.avoid="Не передавать продукты с нарушенной упаковкой, признаками порчи или неизвестной историей хранения.";
+   r.where="Лучший вариант — безопасно использовать продукт, а не отправлять его в отходы.";
+  }else if(a.kind==="oil"){
+   r.title="Растительное масло и жир";r.level="Не сливать в канализацию";
+   r.steps=["Дайте маслу полностью остыть.","Не сливайте масло в раковину, унитаз, ливневую канализацию или на землю.","Для регулярных или больших объёмов в столовой / кафе уточните договорной сбор у специализированной организации.","Для небольшого бытового объёма уточните местный способ упаковки и удаления; не выливайте жидкость в контейнер."];
+   r.avoid="Не сливать масло в канализацию и не выливать его на почву.";
+   r.where="Для организации с регулярными объёмами нужен согласованный отдельный маршрут. Для дома уточните способ безопасного удаления в местной системе ТКО.";
+   r.sourceKind="rules";
+  }else if(a.kind==="animal"){
+   r.title="Остатки мяса, рыбы и молочных продуктов";r.level="Не смешивать с сухим вторсырьём";
+   r.steps=["Не компостируйте мясо, рыбу и молочные продукты в открытом домашнем компостере.","Если продукты испорчены, упакуйте их так, чтобы исключить протекание и открытый доступ животных.","Не помещайте пищевые остатки в контейнер для бумаги, стекла или пластика.","Сокращайте такие отходы планированием закупок, порций и правильным хранением."];
+   r.avoid="Не класть пищу в контейнеры для сухого вторсырья и не оставлять её открытой.";
+   r.where=nizh?"В Нижневартовске муниципальные правила различают сухие и влажные группы ТКО. Следуйте маркировке контейнеров на вашей площадке.":"Следуйте маркировке контейнерной площадки и местным правилам накопления ТКО.";
+   r.sourceKind="rules";
+  }else if(a.kind==="peels"){
+   r.title="Растительные очистки";r.level="Предотвращение пищевых потерь или контролируемое компостирование";
+   r.steps=["Убедитесь, что очистки не пригодны для дальнейшего использования в приготовлении пищи.","Компостируйте их только в подходящей системе с контролем влажности, доступа животных и процесса.","Не добавляйте в домашний компост мясо, рыбу, молочные продукты и масло.","Если оборудованного компостера нет, следуйте местной схеме обращения с влажными / органическими отходами."];
+   r.avoid="Не оставлять пищевые отходы открытыми и не класть их в контейнер для сухого вторсырья.";
+   r.where=nizh?"В правилах благоустройства Нижневартовска выделены влажные (органические) отходы. Ориентируйтесь на маркировку контейнера на вашей площадке.":"Уточните, предусмотрен ли в вашем населённом пункте отдельный поток органических отходов.";
+   r.sourceKind="rules";
+  }else{
+   r.title="Приготовленные или испорченные пищевые остатки";r.level="Безопасное обращение и сокращение потерь";
+   r.steps=[a.state==="unknown"?"Не передавайте продукт другим людям, пока безопасность и условия хранения не установлены.":"Не передавайте испорченные продукты для употребления.","Упакуйте остатки так, чтобы исключить протекание и открытый доступ животных.","Не помещайте пищевые остатки в контейнер для сухого вторсырья.","Для снижения объёма отходов анализируйте причины: закупка, хранение, приготовление или размер порций."];
+   r.avoid="Не передавать сомнительные продукты другим людям и не смешивать пищевые остатки с сухим вторсырьём.";
+   r.where=nizh?"В Нижневартовске следуйте маркировке контейнеров для влажных (органических) и смешанных отходов.":"Следуйте местной схеме накопления ТКО; наличие отдельного сбора органики нужно проверить.";
+   r.sourceKind="rules";
+  }
+ }
+ const sources=getRouteSources(r.sourceKind,city);
+ const facts=(routeFields[category]||[]).map(field=>{const opt=field.opts.find(option=>option[0]===a[field.id]);return {label:field.label,value:opt?opt[1]:String(a[field.id]||"")};});
+ r.category=category;r.categoryLabel=routeCategoryNames[category]||category;r.city=city;r.date=new Date().toISOString();
+ r.facts=facts;r.typeLabel=facts[0]?facts[0].label:"Тип предмета";r.typeText=facts[0]?facts[0].value:"";
+ r.stateLabel=facts[1]?facts[1].label:"Состояние";r.stateText=facts[1]?facts[1].value:"";
+ r.recipient=recipient;r.sources=sources;
+ r.warning="Пункт приёма, график и перечень фракций могут меняться. Не обозначайте предмет как переработанный до фактической передачи и подтверждения дальнейшего маршрута.";
+ return r;
+}
+
 function renderRouteResult(route){
  latestRoute=route;
- const detailText=route.typeLabel+": "+route.typeText+"; "+route.stateLabel.toLowerCase()+": "+route.stateText;
+ const facts=Array.isArray(route.facts)?route.facts:[{label:route.typeLabel||"Тип предмета",value:route.typeText||"—"},{label:route.stateLabel||"Состояние",value:route.stateText||"—"}];
+ const sources=Array.isArray(route.sources)?route.sources:[];
+ const factsHtml=facts.map(item=>'<li><b>'+escapeHtml(item.label)+':</b> '+escapeHtml(item.value)+'</li>').join("");
+ const sourceHtml=sources.map(source=>'<p class="route-source"><a href="'+escapeHtml(source.url)+'" target="_blank" rel="noopener">'+escapeHtml(source.label)+' ↗</a><small>'+escapeHtml(source.note)+'</small></p>').join("");
+ const basis=sources.length?"Официальный источник указан":"Общая рекомендация";
+ const basisNote=sources.length?"Ссылка ведёт на официальный региональный или муниципальный ресурс; она помогает проверить правила, контакты или перечень, но не гарантирует приём конкретного предмет.":"Это общий принцип повторного использования, ремонта или безопасного обращения; наличие пункта приёма не подтверждено.";
+ const checkLabel=route.urgent?"Нужно уточнить безопасный порядок":route.recipient==="yes"?"Вы отметили, что условия получателя проверены":"Нужно уточнить приём";
+ const checkNote=route.recipient==="yes"&&!route.urgent?"Отметка основана на вашем ответе; платформа не проверяет условия организации самостоятельно.":"До поездки уточните, принимается ли именно этот материал, в каком состоянии, по какому адресу и в какие часы.";
  $("#routeResult").hidden=false;
- $("#routeResult").innerHTML='<h3>'+escapeHtml(route.title||"Рекомендуемая последовательность")+' · '+escapeHtml(route.city)+'</h3><p class="route-facts">'+escapeHtml(detailText)+'</p><ol class="steps">'+route.steps.map(x=>'<li>'+escapeHtml(x)+'</li>').join("")+'</ol><div class="warning">'+escapeHtml(route.warning)+'</div><button id="saveRoute" class="btn primary small route-save" type="button">Сохранить решение в истории</button>';
+ $("#routeResult").innerHTML='<span class="tag">'+escapeHtml(route.categoryLabel||"Выбранная категория")+'</span>'+
+  '<h3>'+escapeHtml(route.title||"Рекомендуемая последовательность")+' · '+escapeHtml(route.city||"")+'</h3>'+
+  '<p class="route-facts">По каким признакам выбран маршрут:</p><ul class="route-fact-list">'+factsHtml+'</ul>'+
+  '<div class="route-reliability"><div><b>'+escapeHtml(basis)+'</b><small>'+escapeHtml(basisNote)+'</small></div><div><b>'+escapeHtml(checkLabel)+'</b><small>'+escapeHtml(checkNote)+'</small></div></div>'+
+  '<div class="result-block"><h4>'+escapeHtml(route.level||"План действий")+'</h4><ol class="steps">'+route.steps.map(step=>'<li>'+escapeHtml(step)+'</li>').join("")+'</ol></div>'+
+  '<div class="result-block"><h4>Чего не делать</h4><p>'+escapeHtml(route.avoid||"Не нарушайте местные правила и не смешивайте разные фракции.")+'</p></div>'+
+  '<div class="result-block"><h4>Куда направить / следующий контакт</h4><p>'+escapeHtml(route.where||"Проверьте местные условия у организации.")+'</p>'+sourceHtml+'</div>'+
+  '<div class="warning">'+escapeHtml(route.warning||"Перед поездкой проверьте условия приёма.")+'</div>'+
+  '<button id="saveRoute" class="btn primary small route-save" type="button">Сохранить решение в истории</button>';
 }
 
 const routeForm=$("#routeForm");
-routeForm.addEventListener("submit",e=>{
- e.preventDefault();
- const key=$("#category").value,city=$("#city").value,recipient=$("#recipient").value,r=routeText[key];
- const typeSelect=$("#routeType"),stateSelect=$("#routeState");
- const rawState=stateSelect.value;
- const steps=[r.first,r[rawState]];
- if(recipient==="yes")steps.push("Сохраните сведения о получателе и условиях приёма: адрес, перечень фракций, график и ограничения.");
- else steps.push("До поездки найдите официального получателя и свяжитесь с ним. Уточните, принимается ли именно этот материал, в каком состоянии и на каких условиях.");
- steps.push("Если маршрут передачи не подтверждён, не обозначайте предмет как переработанный. Зафиксируйте, что требует уточнения.");
- const route={
-  date:new Date().toISOString(),category:key,categoryLabel:$("#category").selectedOptions[0].textContent,
-  city,typeLabel:routeFields[key][0].label,typeText:typeSelect.selectedOptions[0].textContent,
-  stateLabel:routeFields[key][1].label,stateText:stateSelect.selectedOptions[0].textContent,
-  recipient,title:r.first,steps,warning:"Это справочная рекомендация, а не подтверждение наличия пункта приёма. Фактические адреса и условия необходимо проверить."
- };
- renderRouteResult(route);
+routeForm.addEventListener("submit",event=>{
+ event.preventDefault();
+ const category=$("#category").value,city=$("#city").value,recipient=$("#recipient").value,answers={};
+ (routeFields[category]||[]).forEach(field=>{const input=$("#route_"+field.id);answers[field.id]=input?input.value:"";});
+ renderRouteResult(makeRoute(category,answers,city,recipient));
 });
-$("#routeResult").addEventListener("click",e=>{
- if(e.target.id!=="saveRoute"||!latestRoute)return;
+$("#routeResult").addEventListener("click",event=>{
+ if(event.target.id!=="saveRoute"||!latestRoute)return;
  const items=getRouteHistory();items.unshift(latestRoute);
- localStorage.setItem(ROUTE_HISTORY_KEY,JSON.stringify(items.slice(0,10)));
- renderHistory();toast("Решение сохранено в истории.");
+ try{localStorage.setItem(ROUTE_HISTORY_KEY,JSON.stringify(items.slice(0,10)));renderHistory();toast("Решение сохранено в истории.");}
+ catch(error){toast("Не удалось сохранить историю в этом браузере.");}
 });
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function num(v){return Number.isFinite(v)?v.toLocaleString('ru-RU',{maximumFractionDigits:2}):'—';}
@@ -329,11 +579,11 @@ function getHistory(){try{const x=JSON.parse(localStorage.getItem('ekoPomoshchni
 function getRouteHistory(){try{const x=JSON.parse(localStorage.getItem(ROUTE_HISTORY_KEY)||"[]");return Array.isArray(x)?x:[]}catch{return[]}}
 function renderHistory(){
  const items=getHistory();
- $("#history").innerHTML=items.length?items.map((d,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(d.objectType)+'</strong><small>'+new Date(d.date).toLocaleString("ru-RU")+' · '+d.people+' чел. · '+escapeHtml(d.period)+'</small></div><div><strong>'+(d.total===null?"Нет данных":num(d.total)+" кг")+'</strong><br><button data-load="'+i+'" type="button">Показать</button></div></div>').join(""):'<p class="hint">Пока нет сохранённых результатов.</p>';
+ $("#assessmentHistory").innerHTML=items.length?items.map((d,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(d.objectType)+'</strong><small>'+new Date(d.date).toLocaleString("ru-RU")+' · '+d.people+' чел. · '+escapeHtml(d.period)+'</small></div><div><strong>'+(d.total===null?"Нет данных":num(d.total)+" кг")+'</strong><br><button data-load="'+i+'" type="button">Показать</button></div></div>').join(""):'<p class="hint">Пока нет сохранённых результатов.</p>';
  const routes=getRouteHistory();
  $("#routeHistory").innerHTML=routes.length?routes.map((r,i)=>'<div class="historyitem"><div><strong>'+escapeHtml(r.categoryLabel)+'</strong><small>'+new Date(r.date).toLocaleString("ru-RU")+' · '+escapeHtml(r.city)+' · '+escapeHtml(r.typeText)+'</small></div><div><button data-route-load="'+i+'" type="button">Показать</button></div></div>').join(""):'<p class="hint">Пока нет сохранённых решений.</p>';
 }
-$("#history").addEventListener("click",e=>{const b=e.target.closest("[data-load]");if(!b)return;const d=getHistory()[Number(b.dataset.load)];if(d)render(d);});
+$("#assessmentHistory").addEventListener("click",e=>{const b=e.target.closest("[data-load]");if(!b)return;const d=getHistory()[Number(b.dataset.load)];if(d)render(d);});
 $("#routeHistory").addEventListener("click",e=>{const b=e.target.closest("[data-route-load]");if(!b)return;const r=getRouteHistory()[Number(b.dataset.routeLoad)];if(r){renderRouteResult(r);$("#route").scrollIntoView({behavior:"smooth"});}});
 $("#exportHistory").addEventListener("click",()=>{
  const payload={assessments:getHistory(),routes:getRouteHistory(),exportedAt:new Date().toISOString()};
@@ -344,7 +594,41 @@ $("#clearHistory").addEventListener("click",()=>{
  localStorage.removeItem("ekoPomoshchnikHistoryV1");localStorage.removeItem(ROUTE_HISTORY_KEY);renderHistory();toast("Локальная история очищена.");
 });
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
+
 renderHistory();
+
+function calcPaper(){
+ const packs=Math.max(0,Number($("#paperPacks").value)||0);
+ const raw=Number($("#paperReduction").value);
+ const percent=Math.max(0,Math.min(100,Number.isFinite(raw)?raw:0));
+ const avoided=packs*percent/100;
+ $("#paperResult").textContent="При заданных значениях можно избежать расхода "+num(avoided)+" пачек в месяц ("+num(avoided*500)+" листов). Это сценарная оценка по введённым данным.";
+}
+$("#paperPacks").addEventListener("input",calcPaper);
+$("#paperReduction").addEventListener("input",calcPaper);
+calcPaper();
+
+const menuToggle=$("#menuToggle"),mainNav=$("#mainnav");
+menuToggle.addEventListener("click",()=>{
+ const open=!mainNav.classList.contains("open");
+ mainNav.classList.toggle("open",open);
+ menuToggle.setAttribute("aria-expanded",String(open));
+ menuToggle.textContent=open?"✕ Закрыть":"☰ Меню";
+});
+mainNav.addEventListener("click",event=>{
+ if(event.target.closest("a")){
+  mainNav.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded","false");
+  menuToggle.textContent="☰ Меню";
+ }
+});
+document.addEventListener("keydown",event=>{
+ if(event.key==="Escape"&&mainNav.classList.contains("open")){
+  mainNav.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded","false");
+  menuToggle.textContent="☰ Меню";
+ }
+});
 </script>
 </body>
 </html>
